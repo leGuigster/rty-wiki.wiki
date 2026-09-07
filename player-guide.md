@@ -981,7 +981,7 @@ If SimpleGyoji bot malfunctions during a match, please contact a Gyoji in *\#gyo
 
 **!fight** is only used for official matches between Rikishi during a basho.
 
-- `!fight shikona advanced`
+- `!fight shikona`
 
 * `!fight` is used during the **[\#Basho](#basho)** and sometimes during **[\#Jungyo](#jungyo)**
 
@@ -993,7 +993,7 @@ If SimpleGyoji bot malfunctions during a match, please contact a Gyoji in *\#gyo
 
 **!spar** is used in all other cases.
 
-- `!spar shikona advanced`
+- `!spar shikona`
 
 * `!spar` is used for **[\#Degeiko](#degeiko)**, **[\#Maezumo](#maezumo)**, the **[\#Rookie Gauntlet](#rookie-gauntlet)**, friendly matches between
 Rikishi, etc.
@@ -1440,7 +1440,7 @@ The current rewards for human commentators are as follows:
 
 If you would like commentary done by the SimpleGyoji bot:
 
-* Use the command **!fight shikona advanced fluff**
+* Use the command **!fight shikona fluff**
 
 * This command can also be used with **!spar** to make solo matches more interesting
 
@@ -1696,9 +1696,9 @@ To switch to another Rikishi you have registered, such as when changing Shikona 
 
 To face another opponent
 
-* !spar shikona \[advanced\] \[Optional Parameters\]
+* !spar shikona \[Optional Parameters\]
 
-* !fight shikona \[advanced\] \[Optional Parameters\]
+* !fight shikona \[Optional Parameters\]
 
 
 Optional Parameters:
@@ -1709,9 +1709,9 @@ Optional Parameters:
 
 To specify two Rikishi facing each other
 
-* !spar rikishi1 rikishi2 \[advanced\] \[Optional Parameters as above\]
+* !spar rikishi1 rikishi2 \[Optional Parameters as above\]
 
-* !fight rikishi1 rikishi2 \[advanced\] \[Optional Parameters as above\]
+* !fight rikishi1 rikishi2 \[Optional Parameters as above\]
 
 To look up a specific Kimarite
 

@@ -1030,15 +1030,13 @@ Etiquette while facing opponents
 
 **Bot personalities**
 
-  * **Basic**- AI chooses one of its best moves.
-
-  * **Aggressive** - AI tries to counter one of your best moves.
-
-  * **Defensive** - AI avoids being countered by your best moves.
-
-  * **Balanced** - AI uses all three criteria to determine its best moves.
-
-  * **Random** - AI chooses a random move.
+|Bot personality | Description |
+| --- | --- |
+| **Basic** | AI chooses one of its best moves. |
+| **Aggressive** | AI tries to counter one of your best moves. |
+| **Defensive** | AI avoids being countered by your best moves. |
+| **Balanced** | AI uses all three criteria to determine its best moves. |
+| **Random** | AI chooses a random move. |
 
 
 - You can still time out versus bots.

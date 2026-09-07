@@ -134,13 +134,13 @@ Rules for paid Shikona changes, as of 08/01/2023
 
 * For all Shikona changes that require a fee to be paid the fees will now be:
 
-  * ***Change 1** - 10% of total Kensho or 2500 Kensho. Whichever amount is higher.
+  * **Change 1** - 10% of total Kensho or 2500 Kensho. Whichever amount is higher.
 
-  * ***Change 2+** - 20% of total Kensho or 5000 Kensho. Whichever amount is higher.
+  * **Change 2+** - 20% of total Kensho or 5000 Kensho. Whichever amount is higher.
 
-* *If you do not have enough Kensho to pay for a change, you can change at the cost of all of your Kensho.
+* If you do not have enough Kensho to pay for a change, you can change at the cost of all of your Kensho.
 
-* *Paid Shikona changes can only be performed during certain periods. Shimpan will advise when Shikonas are open to be changed. This will be approximately 3 to 4 times per year during Degeiko periods. All paid requests will be denied if not within these periods. 
+* Paid Shikona changes can only be performed during certain periods. Shimpan will advise when Shikonas are open to be changed. This will be approximately 3 to 4 times per year during Degeiko periods. All paid requests will be denied if not within these periods. 
 
 * Shikona changes from Makuuchi Yusho or promotion to Ozeki / Yokozuna are not subject to these restrictions.
 

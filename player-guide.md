@@ -1,6 +1,3 @@
-This is the current ruleset for RTY. For previous versions of the rules,
-please refer to [Guide:Old_Rules](Guide-Old-Rules).
-
 ## [Rikishi](#rikishi)
 
 ### [Attributes](#attributes)

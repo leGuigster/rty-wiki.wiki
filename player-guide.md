@@ -638,10 +638,10 @@ The Injury Roll formula changes based on current Fatigue:
 
 |	Fatigue	|	Injury roll formula	|	Injury applied	|
 |	:---:	|	:---:	|	:---	|
-|	0-39%	|	3d54 t33 -1	|	Only the highest severity Injury is applied.  All injury attempts are on the same attribute.	|
-|	40-59%	|	3d54 t33	|	Only the highest severity Injury is applied.  All injury attempts are on the same attribute.	|
-|	60-79%	|	3d54 t33	|	Each successful Injury is applied.  For each injury attempt, one attribute is selected at random.	|
-|	80%+	|	3d54 t33 +1  (AKA a Severity 1 Injury is guaranteed for each roll)	|	Each successful Injury is applied.  For each injury attempt, one attribute is selected at random.	|
+|	0-39%	|	3d54 t33 -1	|	Only the highest severity Injury is applied.<br>All injury attempts are on the same attribute.	|
+|	40-59%	|	3d54 t33	|	Only the highest severity Injury is applied.<br>All injury attempts are on the same attribute.	|
+|	60-79%	|	3d54 t33	|	Each successful Injury is applied.<br>For each injury attempt, one attribute is selected at random.	|
+|	80%+	|	3d54 t33 +1<br>(AKA a Severity 1 Injury is guaranteed for each roll)	|	Each successful Injury is applied.<br>For each injury attempt, one attribute is selected at random.	|
 
 When rolling manually for Slohyo, the command **!injure shikona fatigue=# injuries=#**' is used in *\#training-and-injury-rolls*
 

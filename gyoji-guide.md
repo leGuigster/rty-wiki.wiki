@@ -309,11 +309,15 @@ Base Die?
 
 # [Perks](#perks)
 
+A Prestiged Rikishi has six available slots with which to purchase Perks.
+
+Only one variant of a perk (ending with a letter, e.g. S1 _A_, S1 _B_ etc..) can be bought.
+
 | Group | Code | Cost | Effect |
 | --- | --- | --- | --- |
 | Stat Bonus | S1A | 4000 | Stat Bonus +1 (applied in 1st Basho) |
 |  | S1B | 7200 | Stat Bonus +2 (applied in 1st Basho) |
-|  | S1C | 13000 | Stat Bonus +3 (2 applied in 1st Basho, 1 applied in 2nd Basho)<br>costs 2 perk slots |
+|  | S1C | 13000 | Stat Bonus +3 (2 applied in 1st Basho, 1 applied in 2nd Basho)<br>**costs 2 perk slots** |
 |  | S1D | 23500 | Stat Bonus +4 (2 applied in 1st Basho, 1 applied in 2nd and 3rd Basho)<br>**costs 2 perk slots** |
 |  |  |  |  |
 | Training Roll Modifiers 1 | T1A | 44000 | -1 t on each training roll |
@@ -322,7 +326,7 @@ Base Die?
 |  |  |  |  |
 | Training Roll Modifiers 2 | T2A | 52500 | add +ir3 to training rolls |
 |  | T2B | 16000 | Add +r3 (not +ir3) to training rolls |
-|  | T2C | 12500 |  Until you reach base 25, the lowest training roll you can receive is 4TP |
+|  | T2C | 12500 | Until you reach base 25, the lowest training roll you can receive is 4TP |
 |  | T2D | 5000 | Until you reach base 22, the lowest training roll you can receive is 5TP |
 |  |  |  |  |
 | Fatigue | F1A | 4000 | No basho fatigue if injured during basho |
@@ -350,6 +354,6 @@ Base Die?
 |  | A2 | 8500 | Additional 1 momentum earned at career high rank. Repeat rank does not count |
 |  | A3 | 8500 | Once per base die, you may ignore an injury. |
 |  |  |  |  |
-| Makushita Tsukidashi | M2 | 15000 | Full stats can be applied in first basho<br>To be bought with S1c/d |
+| Makushita Tsukidashi | M2 | 15000 | Full stats can be applied in first basho<br>To be bought with S1C or S1D |
 |  |  |  |  |
 | Kabu | K1 | 42000 | A retired Player can begin their own heya |

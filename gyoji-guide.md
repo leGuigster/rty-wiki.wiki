@@ -59,7 +59,7 @@
 
 
 | Total TP Spent | Cost to Raise Attribute |
-| --- | --- |
+| :---: | :---: |
 | 0-12 | 1 |
 | 13-36 | 2 |
 | 37+ | 3 |

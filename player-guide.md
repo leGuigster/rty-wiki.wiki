@@ -639,7 +639,7 @@ An Injury Roll happens whenever an opponent rolls equal to or higher than a Riki
 The Injury Roll formula changes based on current Fatigue:
 
 |	Fatigue	|	Injury roll formula	|	Injury applied	|
-|	:-:	|	:-:	|	:---------------	|
+|	:---:	|	:---:	|	:---	|
 |	0-39%	|	3d54 t33 -1	|	Only the highest severity Injury is applied.  All injury attempts are on the same attribute.	|
 |	40-59%	|	3d54 t33	|	Only the highest severity Injury is applied.  All injury attempts are on the same attribute.	|
 |	60-79%	|	3d54 t33	|	Each successful Injury is applied.  For each injury attempt, one attribute is selected at random.	|
@@ -1083,7 +1083,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 #### [Kimarite](#kimarite)
 
 
-| **Yotsu** ?? |  |
+| **Yotsu** 四つ |  |
 | --- | --- |
 | Y1 | **Yorikiri** | ???? | Power + Balance |  |
 | Frontal force out - maintaining a grip on your opponent's mawashi, forcing them backwards out of the ring. |  |
@@ -1204,7 +1204,7 @@ Either rikishi may receive a Stat Bonus according to the difference between the 
 
 
 | Stat Advantage Table |  |
-| --- | --- |
+| :---: | :---: |
 | Difference | Stat Bonus |  |
 | 1-4 | +1 |
 | 5-9 | +2 |
@@ -1215,7 +1215,7 @@ Yokozuna and Ozeki receive different Stat Bonuses as follows:
 
 
 | Yokozuna and Ozeki Stat Advantage Table |  |
-| --- | --- |
+| :---: | :---: |
 | Difference | Stat Bonus |  |
 | 1-4 | +2 |
 | 5-9 | +3 |
@@ -1237,7 +1237,7 @@ During Basho matches, Focus Points may be spent to add ir to a roll.
 
 
 | Focus Die Table |  |  |
-| --- | --- | --- |
+| --- | :---: | :---: |
 | Rank | Cost | Add |  |
 | Non-Ozeki/Yokozuna | 4 FP | +ir3 |
 | Ozeki/Yokozuna | 5 FP | +ir4 |
@@ -1282,7 +1282,7 @@ If the attacker rolls equal to or within 2 points higher than the defender, a Mo
 An additional 1d10 is rolled with the result as follows:
 
 | Monoii table |  |  |
-| --- | --- | --- |
+| :---: | --- | --- |
 | Roll | Ruling | Result |  |  |
 | 1-7 | Gyoji gunbai doori | Attacker wins |
 | 8 | Torinaoshi | Rematch |
@@ -1620,7 +1620,7 @@ Players may also earn Degeiko points by commentating sparring matches
 
 
 | Type of Match | Win | Lose | Commentator |
-|-|-|-|-|
+|-|:---:|:---:|:---:|
 | New player (0 bashos fought in), not commentated | 1 | 1 | - |
 | New Player, third party commentated | 2 | 2 | 2 |
 | New Player, self-commentated | - | - | 2 |

@@ -306,3 +306,51 @@ Base Die?
 * after the first drop, every 10 unique injuries = lose 4 basho worth of progress on base die
 
 ------------------------------------------------------------------------
+
+# [Perks](#perks)
+
+|  Group  |  Description  |  Code  |  Cost  |  Effect  |  Requirement / Notes  |
+|  ---  |  ---  |  :---:  |  ---:  |  ---  |  ---  |
+|  Stat Bonus  |  Offers a bonus to the initial base stats which do not count against TP calculation costs.  Only one of these perks can be purchased per rikishi and points can be distributed in any legal combination.  |  S1a  |  4000  |  Stat Bonus +1 (applied in 1st Basho)  |  -  |
+|     |    |  S1b  |  7200  |  Stat Bonus +2 (applied in 1st Basho)  |  -  |
+|     |    |  S1c  |  13000  |  Stat Bonus +3 (2 applied in 1st Basho, 1 applied in 2nd Basho)  |  costs 2 perk slots  |
+|     |    |  S1d  |  23500  |  Stat Bonus +4 (2 applied in 1st Basho, 1 applied in 2nd and 3rd Basho)  |  costs 2 perk slots  |
+|     |    |    |    |    |    |
+|  Training Roll Modifiers 1  |  Offers a bonus to all training rolls  |  T1a  |  44000  |  -1 t on each training roll  |    |
+|    |    |  T1b  |  15000  |  -1 t bonus when earning a prize  |    |
+|    |    |  T1c  |  8500  |  -1t on KK, +1t on 7-8, +2 t on 6-9 or worse  |    |
+|    |    |    |    |    |    |
+|  Training Roll Modifiers 2  |  Offers a bonus to all training rolls  |  T2a  |  52500  |  add +ir3 to training rolls  |    |
+|    |    |  T2b  |  16000  |  add +r3 (not +ir3) to training rolls  |    |
+|    |    |  T2c  |  12500  |  4 TP floor until you reach base 25  |    |
+|    |    |  T2d  |  5000  |  5 TP protection extends while you are base 21  |    |
+|    |    |    |    |    |    |
+|  Fatigue  |  Offers various fatigue bonuses which can be purchased once per rikishi.  |  F1a  |  4000  |  No basho fatigue if injured during basho  |    |
+|    |    |  F1b  |  12500  |  Gain round fatigue one round later.  |    |
+|    |    |  F1c  |  25000  |  Fatigue die costs only 6% fatigue.  |    |
+|    |    |    |    |    |    |
+|  Momentum  |  Offers various momentum bonuses which can be purchased once per rikishi.  |  M1a  |  7000  |  ichimon bonus +1  |    |
+|    |    |  M1b  |  7000  |  prize or JY +1 in Makuuchi  |    |
+|    |    |  M1c  |  20000  |  momentum gain +1 at Sanyaku  |    |
+|    |    |    |    |    |    |
+|  Focus  |  Offers various focus die related bonuses.  |  F2a  |  7000  |  five free focus points to start each basho  |    |
+|    |    |  F2b  |  35000  |  focus dice cost does not increase for Yokozuna or Ozeki  |    |
+|    |    |  F2c  |  5000  |  focus dice cost only 3 FP in Juryo and below  |    |
+|    |    |  F2d  |  15000  |  focus dice cost does not increase for Ozeki  |    |
+|    |    |    |    |    |    |
+|  Sansho  |  -  |  P1  |  8500  |  On promotion to Juryo they get a 4d40 t20 training roll. Floor of 1  |    |
+|    |    |  P2  |  8500  |  Each time they reach a career high rank, they earn a FD  |    |
+|    |    |  P3  |  8500  |  On achieveing base 23 they earn a recovery die  |    |
+|    |    |    |    |    |    |
+|  Threshold  |  Threshold modifications.  |  I1a  |  75000  |  Threshold is 3 higher than usual  |    |
+|    |    |  I1b  |  35000  |  Threshold is 2 higher than usual  |    |
+|    |    |  I1c  |  10000  |  Threshold is 1 higher than usual  |    |
+|    |    |    |    |    |    |
+|  Achievements  |  -  |  A1  |  10000  |  Resting restores 45% fatigue instead of 40%  |    |
+|    |    |  A2  |  8500  |  Additional 1 momentum at career high rank. repeat rank does not count  |    |
+|    |    |  A3  |  8500  |  Once per base die, you may ignore an injury.  |    |
+|    |    |    |    |    |    |
+|  Makushita Tsukidashi  |  Prestiged Rikishi starts career in Mid-Makushita. To be bought in conjunction with S1c/d  |  M2  |  15000  |  Full stats can be applied in first basho  |    |
+|    |    |    |    |    |    |
+|    |    |    |    |    |    |
+|  Kabu  |  A retired Player can begin their own heya  |  K1  |  42000  |    |    |

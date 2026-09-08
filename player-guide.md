@@ -715,9 +715,10 @@ As of 5/24 (for Natsu 2024)
 Injury Threshold is decreased past 20% Fatigue as follows:
 
 
-| Fatigue and Injury Threshold |  |  |  |  |
-| :---: | :---: | :---: | :---: | :---: |
+**Fatigue and Injury Threshold**
+
 | Fatigue | Injury Threshold Reduction | | Fatigue | Injury Threshold Reduction |  |  |  |  |
+| :---: | :---: | :---: | :---: | :---: |
 | 20 | 0 |  | 65 | 21 |
 | 25 | 3 |  | 70 | 23 |
 | 30 | 5 |  | 75 | 25 |

@@ -402,7 +402,7 @@ Momentum Points are used to temporarily raise a Rikishi's Attributes for a singl
 #### Momentum Chart
 
 | Momentum | Condition |
-| --- | --- |
+| :---: | --- |
 | +1 | Kachikoshi (see note below) |
 | +2 | 10 or more wins in Juryo / Makushita |
 | | Re-promotion to Makuuchi / Juryo |
@@ -528,7 +528,7 @@ Base die value increases after completing a certain number of basho, as follows:
 
 
 | Base Die Value |  |
-| --- | --- |
+| :---: | :---: |
 | Basho Completed | Base Die Value |  |
 | 0 | 20 |
 | 1 | 21 |
@@ -554,8 +554,8 @@ Accumulating 15 **[\#Base Fatigue](#base-fatigue)** will drop Base Die Value by 
 A Rikishi with a high Base Die who drops to lower divisions may have their Base Die temporarily capped as follows:
 
 
-| + Base Die Division Caps |  |
-| --- | --- |
+| Base Die Division Caps |
+| --- | :---: |
 | Division | Base Die Cap |  |
 | Makuuchi | None |
 | Juryo | b24 |

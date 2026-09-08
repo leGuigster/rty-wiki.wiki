@@ -639,7 +639,7 @@ An Injury Roll happens whenever an opponent rolls equal to or higher than a Riki
 The Injury Roll formula changes based on current Fatigue:
 
 |	Fatigue	|	Injury roll formula	|	Injury applied	|
-|	:-:	|	:-:	|	:---	|
+|	:-:	|	:-:	|	:---------------	|
 |	0-39%	|	3d54 t33 -1	|	Only the highest severity Injury is applied. All injury attempts are on the same attribute.	|
 |	40-59%	|	3d54 t33	|	Only the highest severity Injury is applied. All injury attempts are on the same attribute.	|
 |	60-79%	|	3d54 t33	|	Each successful Injury is applied. For each injury attempt, one attribute is selected at random.	|

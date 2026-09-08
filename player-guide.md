@@ -638,19 +638,12 @@ An Injury Roll happens whenever an opponent rolls equal to or higher than a Riki
 
 The Injury Roll formula changes based on current Fatigue:
 
-<html><body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-\| | Fatigue | \| | Injury roll formula | \| | Injury applied | \|
--- | -- | -- | -- | -- | -- | --
-\| | :---: | \| | :---: | \| | :--- | \|
-\| | 0-39% | \| | 3d54 t33 -1 | \| | Only the highest severity Injury is applied. All injury attempts are on the same attribute. | \|
-\| | 40-59% | \| | 3d54 t33 | \| | Only the highest severity Injury is applied. All injury attempts are on the same attribute. | \|
-\| | 60-79% | \| | 3d54 t33 | \| | Each successful Injury is applied. For each injury attempt, one attribute is selected at random. | \|
-\| | 80%+ | \| | 3d54 t33 +1 (AKA a Severity 1 Injury is guaranteed for each roll) | \| | Each successful Injury is applied. For each injury attempt, one attribute is selected at random. | \|
-
-<!--EndFragment-->
-</body>
-</html>
+|	Fatigue	|	Injury roll formula	|	Injury applied	|
+|	:---:	|	:---:	|	:---	|
+|	0-39%	|	3d54 t33 -1	|	Only the highest severity Injury is applied. All injury attempts are on the same attribute.	|
+|	40-59%	|	3d54 t33	|	Only the highest severity Injury is applied. All injury attempts are on the same attribute.	|
+|	60-79%	|	3d54 t33	|	Each successful Injury is applied. For each injury attempt, one attribute is selected at random.	|
+|	80%+	|	3d54 t33 +1 (AKA a Severity 1 Injury is guaranteed for each roll)	|	Each successful Injury is applied. For each injury attempt, one attribute is selected at random.	|
 
 When rolling manually for Slohyo, the command **!injure shikona fatigue=# injuries=#**' is used in *\#training-and-injury-rolls*
 

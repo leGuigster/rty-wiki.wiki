@@ -663,8 +663,12 @@ When rolling manually for Slohyo, the command **!injure shikona fatigue=# injuri
 
 #### [Injury Recovery](#injury-recovery)
 
+Injuries are healed between basho following an automatic formula.
 
-Basic formula is **2d50 t33 +1**
+This Section is a work in progress to detail the process
+
+
+<!--Basic formula is **2d50 t33 +1**
 
 After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 
@@ -676,7 +680,7 @@ After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 
 * Extra recovery points are not carried over.
 
-* Permanent Injuries cannot be recovered.
+* Permanent Injuries cannot be recovered.-->
 
 **NOTE:** Injuries are not automatically healed by the bot. They must be manually applied with the **!register** command either by the player during Degeiko or by a Gyoji when readying for the next Basho.
 

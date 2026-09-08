@@ -342,7 +342,7 @@ Only one variant of a perk (ending with a letter, e.g. S1 _A_, S1 _B_ etc..) can
 |  | F2C | 5000 | Focus dice cost reduced to 3 FP in Juryo and below |
 |  | F2D | 15000 | Focus dice cost does not increase for Ozeki |
 |  |  |  |  |
-| Sansho | P1 | 8500 | On promotion to Juryo you get an additional 4d40 t20 training roll. Floor of 1 |
+| Sansho | P1 | 8500 | On promotion to Juryo you get an additional 4d40 t20 training roll.<br>Floor of 1 |
 |  | P2 | 8500 | Each time you reach a career high rank, you earn an additional FD |
 |  | P3 | 8500 | On reaching base 23 you earn a recovery die |
 |  |  |  |  |

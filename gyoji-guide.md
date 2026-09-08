@@ -329,7 +329,7 @@ Base Die?
 |    |    |  F1b  |  12500  |  Gain round fatigue one round later.  |    |
 |    |    |  F1c  |  25000  |  Fatigue die costs only 6% fatigue.  |    |
 | | | | | | |
-|  Momentum  |  Offers various momentum bonuses which can be purchased once per rikishi.  |  M1a  |  7000  |  ichimon bonus +1  |    |
+|  Momentum  |  Offers various momentum bonuses which can be purchased once per rikishi.  |  M1a  |  7000  |  heya bonus +1  |    |
 |    |    |  M1b  |  7000  |  prize or JY +1 in Makuuchi  |    |
 |    |    |  M1c  |  20000  |  momentum gain +1 at Sanyaku  |    |
 | | | | | | |

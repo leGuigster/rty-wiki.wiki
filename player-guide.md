@@ -665,7 +665,7 @@ When rolling manually for Slohyo, the command **!injure shikona fatigue=# injuri
 
 Injuries are healed between basho following an automatic formula.
 
-This Section is a work in progress to detail the process
+_This Section is a work in progress to detail the process_
 
 
 <!--Basic formula is **2d50 t33 +1**

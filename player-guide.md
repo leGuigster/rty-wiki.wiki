@@ -2,15 +2,13 @@
 
 ### [Attributes](#attributes)
 
-* **Power** - The raw strength of a Rikishi, for those that want to simply overpower their opponents.
-
-* **Balance** - Your Rikishi's ability to stay on their feet, effectively carry their weight, manipulate momentum, and leverage their opponent into bad situations.
-
-* **Footwork** - The dexterity, speed, and agility of your Rikishi.
-
-* **Technique** - The technical proficiency of your Rikishi.
-
-* **Spirit** - This reflects your Rikishi’s endurance and ability to keep fighting.
+| Attribute | Description |
+| --- | --- |
+| **Power** | The raw strength of a Rikishi, for those that want to simply overpower their opponents. |
+| **Balance** | Your Rikishi's ability to stay on their feet, effectively carry their weight, manipulate momentum, and leverage their opponent into bad situations. |
+| **Footwork** | The dexterity, speed, and agility of your Rikishi. |
+| **Technique** | The technical proficiency of your Rikishi. |
+| **Spirit** | This reflects your Rikishi’s endurance and ability to keep fighting. |
 
 
 To increase Attributes, see **[\#Training Points](#training-points)**

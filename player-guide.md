@@ -956,7 +956,7 @@ Upon declaring Intai, any Kensho and Mochikyukin earned by that Rikishi may then
 
 A Prestiged Rikishi has six available slots with which to purchase Perks, with additional restrictions listed in the spreadsheet linked below.
 
-As of 4/15/21, the following Perks are available: [Perks Sheet](https://docs.google.com/spreadsheets/d/1s-2Q3GscBfwP0kXQ1NukKDsEsJFbBGDFGZH_S-gSpt8/edit?usp=sharing)
+The following Perks are available: [Perks Sheet](https://github.com/leGuigster/rty-wiki/wiki/gyoji-guide#perks)
 
 ## [In the Dohyo](#in-the-dohyo)
 

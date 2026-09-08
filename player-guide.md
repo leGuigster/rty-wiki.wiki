@@ -50,7 +50,7 @@ Your rikishi is at their best with a strong grip on the opponent’s mawashi. Ri
 
 
 | **Power** | **Balance** | **Footwork** | **Technique** | **Spirit** |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: |
 | 4 | 4 | 2 | 3 | 2 |
 
 
@@ -61,7 +61,7 @@ Your rikishi steps up to the dohyo with the sole intention of being the only one
 
 
 | **Power** | **Balance** | **Footwork** | **Technique** | **Spirit** |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: |
 | 3 | 4 | 2 | 2 | 4 |
 
 
@@ -71,7 +71,7 @@ Your rikishi steps up to the dohyo with the sole intention of being the only one
 Your rikishi is fast and agile, relying on their footwork and speed to send their opponents to the clay. Rikishi who specialize in Kakete techniques utilize a variety of leg tripping techniques to force their opponents off balance and tumbling to the clay.
 
 | **Power** | **Balance** | **Footwork** | **Technique** | **Spirit** |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: |
 | 2 | 2 | 4 | 4 | 3 |
 
 
@@ -80,7 +80,7 @@ Your rikishi is fast and agile, relying on their footwork and speed to send thei
 Your rikishi has a sharp mind, focusing on the technical aspects of sumo to outwit their opponents. Rikishi who specialize in Tokushuwaza have excellent ring sense, knowing exactly when and how to bring down their opponents with a variety of rare winning techniques.
 
 | **Power** | **Balance** | **Footwork** | **Technique** | **Spirit** |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: |
 | 4 | 2 | 3 | 4 | 2 |
 
 
@@ -90,7 +90,7 @@ Your rikishi focuses on forward movement, using their hands to push and thrust t
 
 
 | **Power** | **Balance** | **Footwork** | **Technique** | **Spirit** |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: |
 | 2 | 3 | 4 | 2 | 4 |
 
 
@@ -102,7 +102,7 @@ Any stat line as long as the sum of all stats equals 15, no stat is below 2, and
 
 
 | **Power** | **Balance** | **Footwork** | **Technique** | **Spirit** |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :---: |
 |x|x|x|x|x
 
 
@@ -252,7 +252,7 @@ Training Points are used to
 
 
 | Total TP Spent | Cost to Raise Attribute |
-| --- | --- |
+| :---: | :---: |
 | 0-12 | 1 |
 | 13-36 | 2 |
 | 37+ | 3 |
@@ -341,7 +341,7 @@ The Training Roll forumla is:
 X = Threshold value that must be rolled equal to or higher to be counted as a success, where each success gives 1 Training Point.
 
 | Training Roll Threshold |  |
-| --- | --- |
+| :---: | :---: |
 | Basho Completed | Threshold Value (X) |  |
 | 0-1 | 10 |
 | 2-3 | 11 |
@@ -356,7 +356,7 @@ X = Threshold value that must be rolled equal to or higher to be counted as a su
 
 
 | Training Roll Bonuses (cumulative) |  |
-| --- | --- |
+| :---: | :---: |
 | Bonus |Condition |
 | +0 | None (default value) |
 | +1 | Juryo / Makushita / Sandanme Yusho |
@@ -757,7 +757,7 @@ As of 7/25/22, the guidelines are as follows:
 #### [Kyujo](#kyujo)
 
 
-休場
+??
 
 **Pre-Basho**
 
@@ -798,7 +798,7 @@ If Kyujo is not declared Mid-Basho (6 matches missed in a row = Auto-Kyujo), the
 #### [Kosho](#kosho)
 
 
-公傷
+??
 
 Kosho does not count toward the number of completed basho for determining **[\#Base Die](#base-die)** value.
 
@@ -819,7 +819,7 @@ If declared **Mid-Basho**, the Rikishi
 #### [Banzukegai](#banzukegai)
 
 
-番付外 (literally, "outside of the Banzuke")
+??? (literally, "outside of the Banzuke")
 
 Kyujo \#1
 
@@ -840,7 +840,7 @@ Consecutive Kyujo \#3
 ### [Kensho & Mochikyukin](#kensho--mochikyukin)
 
 
-**Kensho (Kenshokin) 懸賞金** is currency readily available to a Rikishi.
+**Kensho (Kenshokin) ???** is currency readily available to a Rikishi.
 
 Kensho is acquired
 
@@ -862,7 +862,7 @@ Kensho may be used
 
 * for various functions in certain **[\#Jungyo](#jungyo)**
 
-**Mochikyukin 持ち給金** is currency that is saved for use once a Rikishi declares **[\#Intai](#intai)**
+**Mochikyukin ????** is currency that is saved for use once a Rikishi declares **[\#Intai](#intai)**
 
 * Mochikyukin is acquired after every Basho
 
@@ -940,7 +940,7 @@ Rikishi are no longer required to **[Intai](#intai)** immediately after completi
 #### [Intai](#intai)
 
 
-There are various circumstances under which a Rikishi may declare Intai 引退, retirement.
+There are various circumstances under which a Rikishi may declare Intai ??, retirement.
 
 * A Rikishi may willingly declare Intai at any time, e.g. if their Player wishes to make a new Rikishi, needs to leave the game, etc.
 
@@ -1082,67 +1082,67 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 #### [Kimarite](#kimarite)
 
 
-| **Yotsu** 四つ |  |
+| **Yotsu** ?? |  |
 | --- | --- |
-| Y1 | **Yorikiri** | 寄り切り | Power + Balance |  |
+| Y1 | **Yorikiri** | ???? | Power + Balance |  |
 | Frontal force out - maintaining a grip on your opponent's mawashi, forcing them backwards out of the ring. |  |
-| Y2 | **Uwatehineri** | 上手捻り | Power + Technique |  |
+| Y2 | **Uwatehineri** | ???? | Power + Technique |  |
 | Overarm twist - to grab the belt of your opponent with an outside grip and twist them down to the side of the grabbing hand. |  |
-| Y3 | **Uwatenage** | 上手投げ | Power + Spirit |  |
+| Y3 | **Uwatenage** | ???? | Power + Spirit |  |
 | Overarm throw - extending your arm over your opponent's arm to grab their mawashi and throwing them to the ground while turning sideways. |  |
-| Y4 | **Shitatenage** | 下手投げ | Balance + Footwork |  |
+| Y4 | **Shitatenage** | ???? | Balance + Footwork |  |
 | Underarm throw - extending your arm under your opponent's arm to grab their mawashi and turning sideways, pulling down and throwing them to the ground. |  |
 | Counter Sequence | **Yorikiri** \> Tsuppari \> **Uwatehineri** \> Hanmi \> **Uwatenage** \> Tawara Kaiten \> **Shitatenage** \> Inashi \> **Yorikiri** |
 
 
-| **Nagete** 投げ手 |  |
+| **Nagete** ??? |  |
 | --- | --- |
-| N1 | **Kakenage** | 掛け投げ | Balance + Spirit |  |
+| N1 | **Kakenage** | ???? | Balance + Spirit |  |
 | Inner thigh throw - to hook your leg inside your opponent's leg and lift it to execute a throw. |  |
-| N2 | **Kotenage** | 小手投げ | Balance + Power |  |
+| N2 | **Kotenage** | ???? | Balance + Power |  |
 | Armlock throw - wrapping your arm around your opponent's extended arm, then throwing them to the ground without touching their mawashi. |  |
-| N3 | **Sukuinage** | 掬い投げ | Balance + Footwork |  |
+| N3 | **Sukuinage** | ???? | Balance + Footwork |  |
 | Beltless arm throw - extending your arm under your opponent's armpit and across their back while turning sideways, forcing them forward and throwing them to the ground without touching the mawashi. |  |
-| N4 | **Kubinage** | 首投げ | Spirit + Technique |  |
+| N4 | **Kubinage** | ??? | Spirit + Technique |  |
 | Headlock throw - wrapping your opponent's head (or neck) in your arms and throwing them down. |  |
 | Counter Sequence | **Kakenage** \> Inashi \> **Kotenage** \> Makikae \> **Sukuinage** \> Tsuppari \> **Kubinage** \> Hanmi \> **Kakenage** |
 
 
-| **Kakete** 掛け手 |  |
+| **Kakete** ??? |  |
 | --- | --- |
-| K1 | **Sotogake** | 外掛 | Footwork + Technique |  |
+| K1 | **Sotogake** | ?? | Footwork + Technique |  |
 | Outside leg trip - wrapping your leg around your opponent's leg from the outside and forcing them to fall backwards. |  |
-| K2 | **Ashitori** | 足取り | Footwork + Spirit |  |
+| K2 | **Ashitori** | ??? | Footwork + Spirit |  |
 | Leg pick - grabbing and lifting your opponent's leg with both hands, causing them to fall over. |  |
-| K3 | **Kekaeshi** | 蹴返し | Footwork + Power |  |
+| K3 | **Kekaeshi** | ??? | Footwork + Power |  |
 | Inner foot sweep - to sweep the inside of your opponent's ankle and knock them down. |  |
-| K4 | **Kirikaeshi** | 切り返し | Balance + Technique |  |
+| K4 | **Kirikaeshi** | ???? | Balance + Technique |  |
 | Twisting knee trip - positioning your knee behind your opponent's leg then twisting them backwards over your leg. |  |
 | Counter Sequence | **Sotogake** \> Makikae \> **Ashitori** \> Tsuppari \> **Kekaeshi** \> Hanmi \> **Kirikaeshi** \> Tawara Kaiten \> **Sotogake** |
 
 
-| **Tokushuwaza** 特殊技 |  |
+| **Tokushuwaza** ??? |  |
 | --- | --- |
-| T1 | **Tsuridashi** | 吊り出し | Technique + Power |  |
+| T1 | **Tsuridashi** | ???? | Technique + Power |  |
 | Frontal lift out - lifting your opponent by the belt and carrying them out of the ring. |  |
-| T2 | **Katasukashi** | 肩透かし | Technique + Footwork |  |
+| T2 | **Katasukashi** | ???? | Technique + Footwork |  |
 | Under-shoulder swing down - wrapping two hands around your opponent's arm, grasping your opponent's shoulder and swinging them down. |  |
-| T3 | **Hikiotoshi** | 引き落とし | Technique + Balance |  |
+| T3 | **Hikiotoshi** | ????? | Technique + Balance |  |
 | Pull down - pulling on your opponent's shoulder, arm, or mawashi and forcing them to fall forwards to the clay. |  |
-| T4 | **Kimedashi** | 極め出し | Power + Spirit |  |
+| T4 | **Kimedashi** | ???? | Power + Spirit |  |
 | Arm barring force out - immobilizing your opponent's arms and shoulders with your arms and forcing them out of the dohyo. |  |
 | Counter Sequence | **Tsuridashi** \> Tawara Kaiten \> **Katasukashi** \> Inashi \> **Hikiotoshi** \> Makikae \> **Kimedashi** \> Tsuppari \> **Tsuridashi** |
 
 
-| **Oshi** 押し |  |
+| **Oshi** ?? |  |
 | --- | --- |
-| O1 | **Hatakikomi** | 叩き込み | Spirit + Footwork |  |
+| O1 | **Hatakikomi** | ???? | Spirit + Footwork |  |
 | Slap down - Slapping down on your opponent's shoulder, back, or arm and forcing them to fall forwards to the clay. |  |
-| O2 | **Okuridashi** | 送り出し | Spirit + Balance |  |
+| O2 | **Okuridashi** | ???? | Spirit + Balance |  |
 | Rear push out - to push your opponent out of the dohyo from behind. |  |
-| O3 | **Tsukidashi** | 突き出し | Spirit + Technique |  |
+| O3 | **Tsukidashi** | ???? | Spirit + Technique |  |
 | Frontal thrust out - thrusting your opponent backwards out of the ring with one or a series of hand thrusts. Hand contact is not maintained. |  |
-| O4 | **Oshidashi** | 押し出し | Footwork + Power |  |
+| O4 | **Oshidashi** | ???? | Footwork + Power |  |
 | Frontal push out - pushing your opponent out of the ring without holding their mawashi. Hand contact is maintained throughout. |  |
 | Counter Sequence | **Hatakikomi** \> Hanmi \> **Okuridashi** \> Tawara Kaiten \> **Tsukidashi** \> Inashi \> **Oshidashi** \> Makikae \> **Hatakikomi** |
 
@@ -1155,23 +1155,23 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 
 | Defenses |  |  |  |
 | --- | --- | --- | --- |
-| D1 | **Inashi** | 往なし | Footwork + Power |
+| D1 | **Inashi** | ??? | Footwork + Power |
 | To sidestep or dodge your opponent's attack. Transitions into Kakete or Yotsu stances. |
 | Counters Yorikiri, Kotenage, Hikiotoshi, Oshidashi. |
 | Countered by Shitatenage, Kakenage, Katasukashi, Tsukidashi. |
-| D2 | **Makikae** | 巻き替え | Power + Spirit |
+| D2 | **Makikae** | ???? | Power + Spirit |
 | To execute a grip reversal on your opponent's mawashi. Transitions into Yotsu or Oshi stances. |
 | Counters Sukuinage, Ashitori, Kimedashi, Hatakikomi. |
 | Countered by Kotenage, Sotogake, Hikiotoshi, Oshidashi. |
-| D3 | **Tawara Kaiten** | 俵回転 | Balance + Footwork |
+| D3 | **Tawara Kaiten** | ??? | Balance + Footwork |
 | To dance or spin at the tawara to avoid being forced out. Transitions into Nagete or Kakete stances. |
 | Counters Shitatenage, Sotogake, Katasukashi, Tsukidashi. |
 | Countered by Uwatenage, Kirikaeshi, Tsuridashi, Okuridashi. |
-| D4 | **Hanmi** | 半身 | Technique + Balance |
+| D4 | **Hanmi** | ?? | Technique + Balance |
 | To take a strong stance, reducing your opponent's momentum. Transitions into Tokushuwaza or Nagete stances. |
 | Counters Uwatenage, Kakenage, Kirikaeshi, Okuridashi. |
 | Countered by Uwatehineri, Kubinage, Kekaeshi, Hatakikomi. |
-| D5 | **Tsuppari** | 突っ張り | Spirit + Technique |
+| D5 | **Tsuppari** | ???? | Spirit + Technique |
 | To deliver a series of thrusts or strikes at your opponent. Transitions into Oshi or Tokushuwaza stances. |
 | Counters Uwatehineri, Kubinage, Kekaeshi, Tsuridashi. |
 | Countered by Yorikiri, Sukuinage, Ashitori, Kimedashi. |
@@ -1272,7 +1272,7 @@ If the defender rolls 50 or more points higher than their opponent, this Critica
 ### [Monoii](#monoii)
 
 
-物言い
+???
 
 If the attacker rolls equal to or within 2 points higher than the defender, a Monoii occurs.
 
@@ -1290,14 +1290,14 @@ An additional 1d10 is rolled with the result as follows:
 #### [Gyoji gunbai doori](#gyoji-gunbai-doori)
 
 
-行司軍配通り
+??????
 
 The attacker wins with their chosen Kimarite.
 
 #### [Torinaoshi](#torinaoshi)
 
 
-取り直し
+????
 
 A rematch immediately occurs between the two Rikishi.
 
@@ -1308,7 +1308,7 @@ A rematch immediately occurs between the two Rikishi.
 #### [Gunbai sashichigae](#gunbai-sashichigae)
 
 
-行司軍配差し違え
+????????
 
 The defender wins by reversal with their chosen Defense.
 
@@ -1374,11 +1374,11 @@ At the start of each block, the Torikumi is released in the *\#torikumi-\[curren
 
 Common terms related to the Torikumi
 
-* **Shonichi 初日** = Day 1, the first day of a Basho
+* **Shonichi ??** = Day 1, the first day of a Basho
 
-* **Nakabi 中日** = Day 8, the midway point of a Basho
+* **Nakabi ??** = Day 8, the midway point of a Basho
 
-* **Senshuraku 千秋楽** = Day 15, the final day of a Basho
+* **Senshuraku ???** = Day 15, the final day of a Basho
 
 ------------------------------------------------------------------------
 
@@ -1394,9 +1394,9 @@ The Banzuke shows the ranking of all currently active Rikishi in RTY.
 #### [Kachikoshi and Makekoshi](#kachikoshi-and-makekoshi)
 
 
-Kachikoshi 勝ち越し = KK = winning record / more wins than losses
+Kachikoshi ???? = KK = winning record / more wins than losses
 
-Makekoshi 負け越し = MK = losing record / more losses than wins
+Makekoshi ???? = MK = losing record / more losses than wins
 
 * When taking Kachikoshi and Makekoshi into account, the mysterious Banzuke Team may follow modified rules compared to real life Sumo.
 
@@ -1491,7 +1491,7 @@ When a Slohyo is run manually by a Gyoji, sometimes the match will run past Roun
 Fusen may occur during a Basho in the following situations.
 
 
-**Fusensho 不戦勝** = forfeit win
+**Fusensho ???** = forfeit win
 
 * Fusen wins are only given in Slohyo matches from Round 3 onwards where an opponent fails to submit Slohyo Form Part 2.
 
@@ -1499,7 +1499,7 @@ Fusen may occur during a Basho in the following situations.
 
 * A Fusensho is indicated with the code "F"
 
-**Fusenpai 不戦敗** = forfeit loss
+**Fusenpai ???** = forfeit loss
 
 
 Fusen losses are given in the following situations:
@@ -1543,11 +1543,11 @@ The requirements may differ from those used in real life, so surprises and mirac
 For Makuuchi Rikishi (except Yokozuna and Ozeki)
 
 
-**Shukunsho 殊勲賞** = Outstanding Performance Prize
+**Shukunsho ???** = Outstanding Performance Prize
 
-**Kantousho 敢闘賞** = Fighting Spirit Prize
+**Kantousho ???** = Fighting Spirit Prize
 
-**Ginousho 技能賞** = Technique Prize
+**Ginousho ???** = Technique Prize
 
 - For winning one prize, +1 TP (added to the **[\#Training
   Roll](#training-rolls)** formula
@@ -1566,7 +1566,7 @@ For Juryo and Makushita Rikishi
 #### [Kinboshi](#kinboshi)
 
 
-A **Kinboshi 金星** (Gold Star) is awarded to a Maegashira Rikishi who defeats a Yokozuna.
+A **Kinboshi ??** (Gold Star) is awarded to a Maegashira Rikishi who defeats a Yokozuna.
 
 ## [Between Basho](#between-basho)
 

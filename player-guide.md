@@ -356,7 +356,7 @@ X = Threshold value that must be rolled equal to or higher to be counted as a su
 
 
 | Training Roll Bonuses (cumulative) |  |
-| :---: | :---: |
+| :---: | --- |
 | Bonus |Condition |
 | +0 | None (default value) |
 | +1 | Juryo / Makushita / Sandanme Yusho |
@@ -369,7 +369,7 @@ Certain Perks may affect the Training Roll formula
 
 
 | Training Roll Perks |  |
-| --- | --- |
+| :---: | --- |
 | Perk Code |Description |Requirement to purchase |  |
 | T1a | -1 t on each training roll | Sekiwake x2 |
 | T1b | -1 t bonus when earning a prize | Komusubi x2 |

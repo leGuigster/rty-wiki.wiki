@@ -958,33 +958,33 @@ A Prestiged Rikishi has six available slots with which to purchase Perks:
 
 | Group | Code | Cost | Effect |
 | --- | --- | --- | --- |
-| Stat Bonus | S1a | 4000 | Stat Bonus +1 (applied in 1st Basho) |
-|  | S1b | 7200 | Stat Bonus +2 (applied in 1st Basho) |
-|  | S1c | 13000 | Stat Bonus +3 (2 applied in 1st Basho, 1 applied in 2nd Basho)<br>costs 2 perk slots |
-|  | S1d | 23500 | Stat Bonus +4 (2 applied in 1st Basho, 1 applied in 2nd and 3rd Basho)<br>costs 2 perk slots |
-| Training Roll Modifiers 1 | T1a | 44000 | -1 t on each training roll |
-|  | T1b | 15000 | -1 t bonus when earning a prize |
-|  | T1c | 8500 | -1t on KK, +1t on 7-8, +2 t on 6-9 or worse |
+| Stat Bonus | S1A | 4000 | Stat Bonus +1 (applied in 1st Basho) |
+|  | S1B | 7200 | Stat Bonus +2 (applied in 1st Basho) |
+|  | S1C | 13000 | Stat Bonus +3 (2 applied in 1st Basho, 1 applied in 2nd Basho)<br>costs 2 perk slots |
+|  | S1D | 23500 | Stat Bonus +4 (2 applied in 1st Basho, 1 applied in 2nd and 3rd Basho)<br>costs 2 perk slots |
+| Training Roll Modifiers 1 | T1A | 44000 | -1 t on each training roll |
+|  | T1B | 15000 | -1 t bonus when earning a prize |
+|  | T1C | 8500 | -1t on KK, +1t on 7-8, +2 t on 6-9 or worse |
 | Training Roll Modifiers 2 | T2a | 52500 | add +ir3 to training rolls |
-|  | T2b | 16000 | add +r3 (not +ir3) to training rolls |
-|  | T2c | 12500 | 4 TP floor until you reach base 25 |
-|  | T2d | 5000 | 5 TP protection extends while you are base 21 |
-| Fatigue | F1a | 4000 | No basho fatigue if injured during basho |
-|  | F1b | 12500 | Gain round fatigue one round later. |
-|  | F1c | 25000 | Fatigue die costs only 6% fatigue. |
-| Momentum | M1a | 7000 | ichimon bonus +1 |
-|  | M1b | 7000 | prize or JY +1 in Makuuchi |
-|  | M1c | 20000 | momentum gain +1 at Sanyaku |
-| Focus | F2a | 7000 | five free focus points to start each basho |
-|  | F2b | 35000 | focus dice cost does not increase for Yokozuna or Ozeki |
-|  | F2c | 5000 | focus dice cost only 3 FP in Juryo and below |
-|  | F2d | 15000 | focus dice cost does not increase for Ozeki |
+|  | T2B | 16000 | add +r3 (not +ir3) to training rolls |
+|  | T2C | 12500 | 4 TP floor until you reach base 25 |
+|  | T2D | 5000 | 5 TP protection extends while you are base 21 |
+| Fatigue | F1A | 4000 | No basho fatigue if injured during basho |
+|  | F1B | 12500 | Gain round fatigue one round later. |
+|  | F1C | 25000 | Fatigue die costs only 6% fatigue. |
+| Momentum | M1A | 7000 | ichimon bonus +1 |
+|  | M1B | 7000 | prize or JY +1 in Makuuchi |
+|  | M1C | 20000 | momentum gain +1 at Sanyaku |
+| Focus | F2A | 7000 | five free focus points to start each basho |
+|  | F2B | 35000 | focus dice cost does not increase for Yokozuna or Ozeki |
+|  | F2C | 5000 | focus dice cost only 3 FP in Juryo and below |
+|  | F2D | 15000 | focus dice cost does not increase for Ozeki |
 | Sansho | P1 | 8500 | On promotion to Juryo they get a 4d40 t20 training roll. Floor of 1 |
 |  | P2 | 8500 | Each time they reach a career high rank, they earn a FD |
 |  | P3 | 8500 | On achieveing base 23 they earn a recovery die |
-| Threshold | I1a | 75000 | Threshold is 3 higher than usual |
-|  | I1b | 35000 | Threshold is 2 higher than usual |
-|  | I1c | 10000 | Threshold is 1 higher than usual |
+| Threshold | I1A | 75000 | Threshold is 3 higher than usual |
+|  | I1B | 35000 | Threshold is 2 higher than usual |
+|  | I1C | 10000 | Threshold is 1 higher than usual |
 | Achievements | A1 | 10000 | Resting restores 45% fatigue instead of 40% |
 |  | A2 | 8500 | Additional 1 momentum at career high rank. repeat rank does not count |
 |  | A3 | 8500 | Once per base die, you may ignore an injury. |

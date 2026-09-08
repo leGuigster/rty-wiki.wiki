@@ -262,7 +262,7 @@ When using Training Points to increase Attributes:
 
 * Assigned Training Points are locked in once a Gyoji readies a Rikishi for a Basho.
 
-* During Degeiko, new Training Points may be freely added and redistributed by using the **!register** command with the new stat line.
+* During Degeiko, new Training Points may be freely added and redistributed by using the **`!register`** command with the new stat line.
 
   * Training Points that have already been spent and locked in from previous Basho cannot be redistributed in this manner.
 
@@ -643,7 +643,7 @@ The Injury Roll formula changes based on current Fatigue:
 |	60-79%	|	3d54 t33	|	Each successful Injury is applied.<br>For each injury attempt, one attribute is selected at random.	|
 |	80%+	|	3d54 t33 +1<br>(AKA a Severity 1 Injury is guaranteed for each roll)	|	Each successful Injury is applied.<br>For each injury attempt, one attribute is selected at random.	|
 
-When rolling manually for Slohyo, the command **!injure shikona fatigue=# injuries=#**' is used in *\#training-and-injury-rolls*
+When rolling manually for Slohyo, the command **`!injure shikona fatigue=# injuries=#`** is used in *\#training-and-injury-rolls*
 
 * **injuries=#** can be omitted if only one Injury needs to be rolled
 
@@ -680,7 +680,7 @@ After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 
 * Permanent Injuries cannot be recovered.-->
 
-**NOTE:** Injuries are not automatically healed by the bot. They must be manually applied with the **!register** command either by the player during Degeiko or by a Gyoji when readying for the next Basho.
+**NOTE:** Injuries are not automatically healed by the bot. They must be manually applied with the **`!register`** command either by the player during Degeiko or by a Gyoji when readying for the next Basho.
 
 #### [Injury Threshold](#injury-threshold)
 
@@ -979,7 +979,7 @@ If SimpleGyoji bot malfunctions during a match, please contact a Gyoji in *\#gyo
 #### [Spar vs Fight](#spar-vs-fight)
 
 
-**!fight** is only used for official matches between Rikishi during a basho.
+**`!fight`** is only used for official matches between Rikishi during a basho.
 
 - `!fight shikona`
 
@@ -991,7 +991,7 @@ If SimpleGyoji bot malfunctions during a match, please contact a Gyoji in *\#gyo
 
 * Focus and Fatigue Dice may be used.
 
-**!spar** is used in all other cases.
+**`!spar`** is used in all other cases.
 
 - `!spar shikona`
 
@@ -1339,7 +1339,7 @@ Checklist to prepare for a Basho
 
 * Makuuchi Rikishi may purchase a **[\#Specialization](#specialization)**
 
-* The Gyoji finalizes the process by using the **!ready** command.
+* The Gyoji finalizes the process by using the **`!ready`** command.
 
 ------------------------------------------------------------------------
 
@@ -1362,7 +1362,7 @@ At the start of each block, the Torikumi is released in the *\#torikumi-\[curren
 
 * Find opponents in *\#bout-finder*. Do not aggressively DM your opponents unless they specify to be contacted through DMs.
 
-* Matches must be initiated using the **!fight** command to be properly logged. (DO NOT USE **!spar**, otherwise you risk forfeiting the match)
+* Matches must be initiated using the **`!fight`** command to be properly logged. (DO NOT USE **`!spar`**, otherwise you risk forfeiting the match)
 
 * If you have trouble coordinating with your opponents, submit a **[\#Slohyo](#slohyo)**
 
@@ -1412,7 +1412,7 @@ Rikishi may obtain live commentary for their Basho bouts.
 
 If you would like commentary from one of the server's lovely personalities:
 
-* **DO NOT START YOUR BOUT.** The commentator must use a special command to allow for pauses between actions: **!fight rikishi1 rikishi2 gyoji**
+* **DO NOT START YOUR BOUT.** The commentator must use a special command to allow for pauses between actions: **`!fight rikishi1 rikishi2 gyoji`**
 
 * Post in *\#match-queue*, listing the Rikishi involved and the match Day.
 
@@ -1440,9 +1440,9 @@ The current rewards for human commentators are as follows:
 
 If you would like commentary done by the SimpleGyoji bot:
 
-* Use the command **!fight shikona fluff**
+* Use the command **`!fight shikona fluff`**
 
-* This command can also be used with **!spar** to make solo matches more interesting
+* This command can also be used with **`!spar`** to make solo matches more interesting
 
 ------------------------------------------------------------------------
 
@@ -1596,7 +1596,7 @@ Anyone can use any Training Camp channel, regardless of current Heya membership.
 ### [Degeiko](#degeiko)
 
 
-Degeiko takes place between every Basho. During this period, you may **!spar** other players to earn Focus Points.
+Degeiko takes place between every Basho. During this period, you may **`!spar`** other players to earn Focus Points.
 
 * Complete 60+ matches to earn 12 Focus Points, the maximum reward.
 
@@ -1664,7 +1664,7 @@ Prizes for Moshi-ai are awarded as follows:
 
 The King of the Hill is a mini-game that opens during the Degeiko period after every Basho.
 
-**!Spar** your way to the top to get the honor of wearing the coveted communal Pink Mawashi! (This is for cosmetic purposes only)
+**`!Spar`** your way to the top to get the honor of wearing the coveted communal Pink Mawashi! (This is for cosmetic purposes only)
 
 * Start the climb at *\#kings-start*. Win against an opponent here to advance to *\#kings-step*.
 
@@ -1688,17 +1688,17 @@ To create a new Rikishi or an alter-ego for Jungyo
 
 Also to update your Rikishi's stats
 
-* !register shikona statline baseDie rank \[specs\]
+* `!register` shikona statline baseDie rank \[specs\]
 
 To switch to another Rikishi you have registered, such as when changing Shikona or using an alter-ego for Jungyo
 
-* !activate shikona
+* `!activate shikona`
 
 To face another opponent
 
-* !spar shikona \[Optional Parameters\]
+* `!spar shikona [Optional Parameters]`
 
-* !fight shikona \[Optional Parameters\]
+* `!fight shikona [Optional Parameters]`
 
 
 Optional Parameters:
@@ -1709,21 +1709,21 @@ Optional Parameters:
 
 To specify two Rikishi facing each other
 
-* !spar rikishi1 rikishi2 \[Optional Parameters as above\]
+* `!spar rikishi1 rikishi2 [Optional Parameters as above]`
 
-* !fight rikishi1 rikishi2 \[Optional Parameters as above\]
+* `!fight rikishi1 rikishi2 [Optional Parameters as above]`
 
 To look up a specific Kimarite
 
-* !kimarite name
+* `!kimarite name`
 
 To look up a Rikishi's info
 
-* !rikishi \[shikona\]
+* `!rikishi [shikona]`
 
 To look up a Rikishi's record
 
-* !record \[shikona\]
+* `!record [shikona]`
 
 
 

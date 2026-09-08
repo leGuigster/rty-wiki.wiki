@@ -554,7 +554,7 @@ Accumulating 15 **[\#Base Fatigue](#base-fatigue)** will drop Base Die Value by 
 A Rikishi with a high Base Die who drops to lower divisions may have their Base Die temporarily capped as follows:
 
 
-| Base Die Division Caps |
+| Base Die Division Caps |  |
 | --- | :---: |
 | Division | Base Die Cap |  |
 | Makuuchi | None |

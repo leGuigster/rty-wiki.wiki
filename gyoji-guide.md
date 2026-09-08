@@ -259,7 +259,7 @@ New Rikishi?
 
 Perks?
 
-* check against <https://docs.google.com/spreadsheets/d/1s-2Q3GscBfwP0kXQ1NukKDsEsJFbBGDFGZH_S-gSpt8/edit?usp=sharing>
+* check against <https://github.com/leGuigster/rty-wiki/wiki/gyoji-guide/_edit#perks>
 
 
 | Training Roll Perks |  |
@@ -312,6 +312,8 @@ Base Die?
 A Prestiged Rikishi has six available slots with which to purchase Perks.
 
 Only one variant of a perk (ending with a letter, e.g. S1 _A_, S1 _B_ etc..) can be bought.
+
+Note: Perk code has to be all caps when using the command `!perks shikona [perk code(s)]`
 
 | Group | Code | Cost | Effect |
 | --- | --- | --- | --- |

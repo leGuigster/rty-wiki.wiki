@@ -351,7 +351,7 @@ Only one variant of a perk (ending with a letter, e.g. S1 _A_, S1 _B_ etc..) can
 |  | I1C | 10000 | Injury Threshold is 1 higher than usual |
 |  |  |  |  |
 | Achievements | A1 | 10000 | Resting restores 45% fatigue instead of 40% |
-|  | A2 | 8500 | Additional 1 momentum earned at career high rank. Repeat rank does not count |
+|  | A2 | 8500 | Additional 1 momentum earned at career high rank.<br>Repeat rank does not count |
 |  | A3 | 8500 | Once per base die, you may ignore an injury. |
 |  |  |  |  |
 | Makushita Tsukidashi | M2 | 15000 | Full stats can be applied in first basho<br>To be bought with S1C or S1D |

@@ -954,42 +954,9 @@ Upon declaring Intai, any Kensho and Mochikyukin earned by that Rikishi may then
 #### [Perks](#perks)
 
 
-A Prestiged Rikishi has six available slots with which to purchase Perks:
+A Prestiged Rikishi has six available slots with which to purchase Perks.
 
-| Group | Code | Cost | Effect |
-| --- | --- | --- | --- |
-| Stat Bonus | S1A | 4000 | Stat Bonus +1 (applied in 1st Basho) |
-|  | S1B | 7200 | Stat Bonus +2 (applied in 1st Basho) |
-|  | S1C | 13000 | Stat Bonus +3 (2 applied in 1st Basho, 1 applied in 2nd Basho)<br>costs 2 perk slots |
-|  | S1D | 23500 | Stat Bonus +4 (2 applied in 1st Basho, 1 applied in 2nd and 3rd Basho)<br>costs 2 perk slots |
-| Training Roll Modifiers 1 | T1A | 44000 | -1 t on each training roll |
-|  | T1B | 15000 | -1t When earning a special prize |
-|  | T1C | 8500 | -1t on KK, +1t on 7-8, +2 t on 6-9 or worse |
-| Training Roll Modifiers 2 | T2a | 52500 | add +ir3 to training rolls |
-|  | T2B | 16000 | Add +r3 (not +ir3) to training rolls |
-|  | T2C | 12500 |  Until you reach base 25, the lowest training roll you can receive is 4TP |
-|  | T2D | 5000 | Until you reach base 22, the lowest training roll you can receive is 5TP |
-| Fatigue | F1A | 4000 | No basho fatigue if injured during basho |
-|  | F1B | 12500 | Gain round fatigue one round later. |
-|  | F1C | 25000 | Fatigue die costs only 6% fatigue. |
-| Momentum | M1A | 7000 | Heya bonus grants an additional +1 stat |
-|  | M1B | 7000 | Earning a prize or JY in Makuuchi grants an additional +1 momentum |
-|  | M1C | 20000 | You earn an additional +1 Momentum when ranked at Sanyaku |
-| Focus | F2A | 7000 | Five free focus points to start each basho |
-|  | F2B | 35000 | Focus dice cost does not increase for Yokozuna or Ozeki |
-|  | F2C | 5000 | Focus dice cost reduced to 3 FP in Juryo and below |
-|  | F2D | 15000 | Focus dice cost does not increase for Ozeki |
-| Sansho | P1 | 8500 | On promotion to Juryo you get an additional 4d40 t20 training roll. Floor of 1 |
-|  | P2 | 8500 | Each time you reach a career high rank, you earn an additional FD |
-|  | P3 | 8500 | On reaching base 23 you earn a recovery die |
-| Threshold | I1A | 75000 | Injury Threshold is 3 higher than usual |
-|  | I1B | 35000 | Injury Threshold is 2 higher than usual |
-|  | I1C | 10000 | Injury Threshold is 1 higher than usual |
-| Achievements | A1 | 10000 | Resting restores 45% fatigue instead of 40% |
-|  | A2 | 8500 | Additional 1 momentum earned at career high rank. Repeat rank does not count |
-|  | A3 | 8500 | Once per base die, you may ignore an injury. |
-| Makushita Tsukidashi | M2 | 15000 | Full stats can be applied in first basho<br>To be bought with S1c/d |
-| Kabu | K1 | 42000 | A retired Player can begin their own heya |
+The list of perks available can be found [here](https://github.com/leGuigster/rty-wiki/wiki/gyoji-guide#perks)
 
 
 ## [In the Dohyo](#in-the-dohyo)

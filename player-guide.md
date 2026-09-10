@@ -647,7 +647,7 @@ When rolling manually for Slohyo, the command **`!injure shikona fatigue=# injur
 
 * Each unique Temporary Injury adds +1 Base Fatigue.
 
-* If a stat were to go below 2 : the stat stays at 2, the difference is added to Base Fatigue.
+* If a stat were to go below 2: the stat stays at 2, the difference is added to Base Fatigue.
 
 * Every 5 Temporary Injuries sustained to a single Attribute will result in an additional Permanent Injury, reducing that stat by 1.
 
@@ -658,6 +658,15 @@ When rolling manually for Slohyo, the command **`!injure shikona fatigue=# injur
 #### [Injury Recovery](#injury-recovery)
 
 Injuries are healed between basho following an automatic formula.
+
+| | Injury recovery | Examples |
+| --- | --- | --- |
+| Basho 0-10 | 75% per stat rounded up | full heals up to 3. 4 would have 1 left over. |
+| Basho 11-15 | 50% per stat rounded up, | 3 injury = 2 recovery |
+| Basho 16-20 | 30% per stat rounded up | 3 injury = 1 recovery. 4 injury = 2 recovery |
+| Basho 21+ | 25% per stat rounded up | 4 injury = 1 recovery. 5 injury = 2 recovery |
+
+
 
 _This Section is a work in progress to detail the process_
 
@@ -676,7 +685,8 @@ After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 
 * Permanent Injuries cannot be recovered.-->
 
-**NOTE:** Injuries are not automatically healed by the bot. They must be manually applied with the **`!register`** command either by the player during Degeiko or by a Gyoji when readying for the next Basho.
+**NOTE:** Injuries are not automatically healed by the bot.
+They must be manually applied with the **`!register`** command either by the player during Degeiko or by a Gyoji when readying for the next Basho.
 
 #### [Injury Threshold](#injury-threshold)
 

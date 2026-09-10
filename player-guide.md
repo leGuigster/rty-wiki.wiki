@@ -338,7 +338,7 @@ The Training Roll forumla is:
 
 X = Threshold value that must be rolled equal to or higher to be counted as a success, where each success gives 1 Training Point.
 
-| Basho Completed | Threshold Value (X) |  |
+| Basho Completed | Threshold Value (X) |
 | :---: | :---: |
 | 0-1 | 10 |
 | 2-3 | 11 |
@@ -366,7 +366,7 @@ Training Roll Bonuses (cumulative)
 Certain Perks may affect the Training Roll formula
 
 
-| Perk Code |Description |Requirement to purchase |  |
+| Perk Code |Description |Requirement to purchase | 
 | :---: | --- |
 | T1a | -1 t on each training roll | Sekiwake x2 |
 | T1b | -1 t bonus when earning a prize | Komusubi x2 |

@@ -1284,25 +1284,25 @@ The defender wins by reversal with their chosen Defense.
 
 Checklist to prepare for a Basho
 
-- Sign-up for the Basho by following the link in the *\#basho-sign-up*
-  channel
-- Ask a Gyoji in *\#gyoji-hotline* to be readied. This is when
+- Sign-up for the Basho by following the link in the [*\#basho-sign-up* channel](https://discord.com/channels/600253054314348582/844129790918393876)
 
-* Training Point distribution is permanently locked in.
+- Ask a Gyoji in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761) to be readied. This is when
 
-* Final checks are made to ensure that your final statline follows **[\#Stat Line Legality](#stat-line-legality)**, not including Momentum and Heya Bonus
+  * Training Point distribution is permanently locked in.
 
-* **[\#Momentum](#momentum)**, **[\#Heya Bonus](#heya-bonus)**, and **[\#Oyakata Bonus](#oyakata-bonus)** is applied.
+  * Final checks are made to ensure that your final statline follows **[\#Stat Line Legality](#stat-line-legality)**, not including Momentum and Heya Bonus
 
-* **[\#Degeiko](#degeiko)** and Jungyo rewards are applied.
+  * **[\#Momentum](#momentum)**, **[\#Heya Bonus (automatically applied](#heya-bonus)**, and **[\#Oyakata Bonus](#oyakata-bonus)** is applied.
 
-* The Gyoji will check if your **[Base Die is softcapped by division](#base-die)**
+  * **[\#Degeiko](#degeiko)** and Jungyo rewards are applied.
 
-* Training Points may be spent to **[recover fatigue](#fatigue)**
+  * The Gyoji will check if your **[Base Die is softcapped by division](#base-die)**
 
-* Makuuchi Rikishi may purchase a **[\#Specialization](#specialization)**
+  * Training Points may be spent to **[recover fatigue](#fatigue)**
 
-* The Gyoji finalizes the process by using the **`!ready`** command.
+  * Makuuchi Rikishi may purchase a **[\#Specialization](#specialization)**
+
+  * The Gyoji finalizes the process by using the **`!ready`** command.
 
 ------------------------------------------------------------------------
 

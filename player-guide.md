@@ -26,7 +26,7 @@ Checklist when creating a new Rikishi:
 
 * Pick a **[\#Shikona](#shikona)**
 
-* **[Follow the instructions here](https://docs.google.com/spreadsheets/d/1Y-xB3KRvsm1Fb6VOItTDElZW5gVcVjl34kXgFt6Yb8w)** and post a screenshot in *\#gyoji-hotline*
+* **[Follow the instructions here](https://docs.google.com/spreadsheets/d/1Y-xB3KRvsm1Fb6VOItTDElZW5gVcVjl34kXgFt6Yb8w)** and post a screenshot in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761)
 
 * Complete **[\#Maezumo](#maezumo)**
 
@@ -116,7 +116,7 @@ General guidelines, as of 8/18/23
 
   * All Shikona must be screened by the Gyoji before a new Rikishi can be registered / given the Amateur Rikishi role.
 
-  * If assistance is needed in choosing a Shikona, ask in *\#gyoji-hotline*. You can ping the @Translators role too.
+  * If assistance is needed in choosing a Shikona, ask in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761). You can ping the @Translators role too.
 
 ##### [Shikona changes](#shikona-changes)
 
@@ -190,7 +190,7 @@ The current heya list as of Hatsu 2024 is:
 
 Please refer to the *\#heya-recruitment-page* channel for more information about each Heya and to check their current recruitment status.
 
-* Please be aware that there is a player cap per Heya, so you will need to ask in *\#gyoji-hotline* if you can be added to the Heya of your choice or if you need to choose another.
+* Please be aware that there is a player cap per Heya, so you will need to ask in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761) if you can be added to the Heya of your choice or if you need to choose another.
 
 Every Basho, each Heya assigns a temporary **[\#Heya Bonus](#heya-bonus)** to an Attribute. Selection methods vary by Heya.
 
@@ -969,7 +969,7 @@ Each human player in a match has 5 minutes to submit a move, otherwise the match
 
 For Slohyo or outstanding cases (SimpleGyoji bot malfunctions), matches may be manually run by a Gyoji.
 
-If SimpleGyoji bot malfunctions during a match, please contact a Gyoji in *\#gyoji-hotline*
+If SimpleGyoji bot malfunctions during a match, please contact a Gyoji in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761)
 
 #### [Spar vs Fight](#spar-vs-fight)
 
@@ -1002,13 +1002,13 @@ Rikishi, etc.
 #### [Matches versus human players](#matches-versus-human-players)
 
 
-Human players may be found in *\#bout-finder*
+Human players may be found in [*\#bout-finder*](https://discord.com/channels/600253054314348582/705806321546690621)
 
 * **DO NOT USE @everyone**
 
-* To find sparring parters (e.g. for Degeiko), the **@Spar** role may be pinged.
+* To find sparring partners (e.g. for Degeiko), the **@Spar** role may be pinged.
 
-* **@here** may be used sparingly, only in *\#bout-finder*
+* **@here** may be used sparingly, only in [*\#bout-finder*](https://discord.com/channels/600253054314348582/705806321546690621)
 
 * Please keep in mind standard etiquette regarding pings. Individual players may be pinged, but do not aggressively harrass them in Direct Messages. Players in RTY may be living in different time zones and unable to respond immediately.
 
@@ -1016,7 +1016,7 @@ Etiquette while facing opponents
 
 * Use the `:rei:` or `:reirei:` emotes to bow to your opponent after a match.
 
-* There is a 5 minute time limit to submit moves, but DO NOT purposefully wait out the time limit every Round. "Moves should be submitted in a timely manner", rule 8 of the \#code-of-conduct.
+* There is a 5 minute time limit to submit moves, but DO NOT purposefully wait out the time limit every Round. "Moves should be submitted in a timely manner", rule 8 of the [*\#code-of-conduct*](https://discord.com/channels/600253054314348582/689092522621927474).
 
 #### [Matches versus bots](#matches-versus-bots)
 
@@ -1317,13 +1317,13 @@ During a Basho, matchups are released in blocks to be completed before a specifi
 
 * This structure may be subject to change per Basho.
 
-At the start of each block, the Torikumi is released in the *\#torikumi-\[current basho name\]* channel.
+At the start of each block, the Torikumi is released in the [*\#torikumi-\[current basho name\]* channel](https://discord.com/channels/600253054314348582/848849297063673886).
 
 * The Torikumi lists your opponents for the current Block.
 
 * These matches may be fought in any order. The Day numbers are mostly for the purposes of match recording.
 
-* Find opponents in *\#bout-finder*. Do not aggressively DM your opponents unless they specify to be contacted through DMs.
+* Find opponents in [*\#bout-finder*](https://discord.com/channels/600253054314348582/705806321546690621). Do not aggressively DM your opponents unless they specify to be contacted through DMs.
 
 * Matches must be initiated using the **`!fight`** command to be properly logged. (DO NOT USE **`!spar`**, otherwise you risk forfeiting the match)
 
@@ -1333,7 +1333,7 @@ At the start of each block, the Torikumi is released in the *\#torikumi-\[curren
 
 * If a rikishi is a no-show and does not fight any bouts during a block, their matches may be replaced with bot fights or rescheduled against other human players.
 
-- As matches are fought, records are automatically kept by the bot in *\#match-recording*, then a Gyoji manually records them in the Master Sheet.
+As matches are fought, records are automatically kept by the bot in [*\#match-recording*](https://discord.com/channels/600253054314348582/784902025930080256), then a Gyoji manually records them in the Master Sheet.
 
 Common terms related to the Torikumi
 
@@ -1377,7 +1377,7 @@ If you would like commentary from one of the server's lovely personalities:
 
 * **DO NOT START YOUR BOUT.** The commentator must use a special command to allow for pauses between actions: **`!fight rikishi1 rikishi2 gyoji`**
 
-* Post in *\#match-queue*, listing the Rikishi involved and the match Day.
+* Post in [*\#match-queue*](https://discord.com/channels/600253054314348582/705504364332318730), listing the Rikishi involved and the match Day.
 
 * If a commentator is available and willing, you will be contacted by them with further instructions (e.g. to ask for character fluff or RP).
 
@@ -1388,7 +1388,7 @@ If you would like commentary from one of the server's lovely personalities:
 
 The current rewards for human commentators are as follows:
 
-* +100 Kensho for every solo commentated match
+* +100 Kensho for every solo commentated match - capped at 2000 kensho
 
 * +50 Kensho to each co-commentator for a match
 
@@ -1424,7 +1424,7 @@ If a gyoji is currently running your slohyo, **please DO NOT fight any live bout
 
 * This is to prevent discrepancies with Fatigue, Focus Dice, and Injuries which may occur during the Slohyo!
 
-If assistance is needed in filling out a Slohyo form, don't be afraid to ask in *\#gyoji-hotline*
+If assistance is needed in filling out a Slohyo form, don't be afraid to ask in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761)
 
 * If both Rikishi submit Slohyo forms, a Gyoji will manually run the match after the deadline for the current block.
 
@@ -1436,7 +1436,7 @@ If assistance is needed in filling out a Slohyo form, don't be afraid to ask in 
 
 When a Slohyo is run manually by a Gyoji, sometimes the match will run past Round 2.
 
-* When this happens, both Rikishi will be pinged in *\#bout-deadlines*
+* When this happens, both Rikishi will be pinged in [*\#bout-deadlines*](https://discord.com/channels/600253054314348582/714592433786191912)
 
 * Rikishi will then have 24 hours to submit **[Slohyo Form Part 2](https://forms.gle/wz8ZuZmYp5qLdX8D7)**.
 
@@ -1629,11 +1629,11 @@ The King of the Hill is a mini-game that opens during the Degeiko period after e
 
 **`!Spar`** your way to the top to get the honor of wearing the coveted communal Pink Mawashi! (This is for cosmetic purposes only)
 
-* Start the climb at *\#kings-start*. Win against an opponent here to advance to *\#kings-step*.
+* Start the climb at [*\#kings-start*](https://discord.com/channels/600253054314348582/818180704041959526). Win against an opponent here to advance to *\#kings-step*.
 
-* Win a match at *\#kings-step* to advance to the top at *\#kings-hill*. The loser starts over again at *\#kings-start*.
+* Win a match at [*\#kings-step*](https://discord.com/channels/600253054314348582/818175555772874782) to advance to the top at [*\#kings-hill*](https://discord.com/channels/600253054314348582/606906677308162048). The loser starts over again at *\#kings-start*.
 
-* Make it to *\#kings-hill* to challenge the current holder of the Pink Mawashi! The winner can give themselves the **King of the Hill** role in *\#reaction-roles*. The loser should be a good sport and remove the role in *\#reaction-roles* and if they wish, start the climb all over again.
+* Make it to *\#kings-hill* to challenge the current holder of the Pink Mawashi! The winner can give themselves the **King of the Hill** role in *\#reaction-roles*. The loser should be a good sport and remove the role in [*\#reaction-roles*](https://discord.com/channels/600253054314348582/993412733485727744) and if they wish, start the climb all over again.
 
   * Use your best judgement at the top of hill. If the King has been away for a relatively long time and enough people are waiting in line, the King loses the mawashi and the others can fight to claim it.
 

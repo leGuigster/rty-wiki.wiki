@@ -684,7 +684,7 @@ After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 As of 3/25/23, Base Injury Threshold is determined by rank
 
 
-| Rank | Base Injury<br>Threshold |  |
+| Rank | Base Injury<br>Threshold |
 | :---: | :---: |
 | Juryo / Makushita / Sandanme | 99 |
 | Makuuchi | 96 |

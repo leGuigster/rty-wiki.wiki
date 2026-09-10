@@ -1244,7 +1244,7 @@ If the attacker rolls equal to or within 2 points higher than the defender, a Mo
 An additional 1d10 is rolled with the result as follows:
 
 
-| Roll | Ruling | Result |  |  
+| Roll | Ruling | Result |  
 | :---: | --- | --- |
 | 1-7 | Gyoji gunbai doori | Attacker wins |
 | 8 | Torinaoshi | Rematch |

@@ -1077,7 +1077,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 #### [Kimarite](#kimarite)
 
 
-| **Yotsu** | **四つ** | | 
+| **Yotsu** | **四つ** | Description | 
 | --- | ---  | --- |
 | Y1<BR>**Yorikiri**<BR>寄り切り  | Power + Balance |  Frontal force out - maintaining a grip on your opponent's mawashi, forcing them backwards out of the ring. |  
 | Y2<BR>**Uwatehineri**<BR>上手捻り | Power + Technique | Overarm twist - to grab the belt of your opponent with an outside grip and twist them down to the side of the grabbing hand. |  
@@ -1085,9 +1085,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 | Y4<BR>**Shitatenage**<BR>下手投げ | Balance + Footwork | Underarm throw - extending your arm under your opponent's arm to grab their mawashi and turning sideways, pulling down and throwing them to the ground. |  
 | Counter<br>Sequence | | **Yorikiri** \> Tsuppari \> **Uwatehineri** \> Hanmi \> **Uwatenage** \> Tawara Kaiten \> **Shitatenage** \> Inashi \> **Yorikiri** |
 
-
-
-| **Nagete** |  **投げ手** |  |
+| **Nagete** |  **投げ手** | Description |
 | --- | --- | --- |
 |  N1<br>**Kakenage**<br> 掛け投げ | Balance + Spirit | Inner thigh throw - to hook your leg inside your opponent's leg and lift it to execute a throw. |
 |  N2<br> **Kotenage**<br>小手投げ  | Balance + Power | Armlock throw - wrapping your arm around your opponent's extended arm, then throwing them to the ground without touching their mawashi. |
@@ -1095,8 +1093,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 |  N4<br> **Kubinage**<br>首投げ  | Spirit + Technique | Headlock throw - wrapping your opponent's head (or neck) in your arms and throwing them down. |
 | Counter<br>Sequence |  | **Kakenage** > Inashi > **Kotenage** > Makikae > **Sukuinage** > Tsuppari > **Kubinage** > Hanmi > **Kakenage** |
 
-
-| **Kakete** | **掛け手** | |
+| **Kakete** | **掛け手** | Description |
 | --- | --- | --- |
 | K1<br>**Sotogake**<br>外掛 | Footwork + Technique | Outside leg trip - wrapping your leg around your opponent's leg from the outside and forcing them to fall backwards. |
 | K2<br>**Ashitori**<br>足取り | Footwork + Spirit | Leg pick - grabbing and lifting your opponent's leg with both hands, causing them to fall over. | 
@@ -1104,8 +1101,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 | K4<br>**Kirikaeshi**<br>切り返し | Balance + Technique | Twisting knee trip - positioning your knee behind your opponent's leg then twisting them backwards over your leg. |  
 | Counter<br>Sequence | | **Sotogake** \> Makikae \> **Ashitori** \> Tsuppari \> **Kekaeshi** \> Hanmi \> **Kirikaeshi** \> Tawara Kaiten \> **Sotogake** |
 
-
-| **Tokushuwaza** | **特殊技** |  |
+| **Tokushuwaza** | **特殊技** | Description |
 | --- | --- | --- |
 | T1<br>**Tsuridashi**<br>吊り出し | Technique + Power | Frontal lift out - lifting your opponent by the belt and carrying them out of the ring. |
 | T2<br>**Katasukashi**<br>肩透かし | Technique + Footwork | Under-shoulder swing down - wrapping two hands around your opponent's arm, grasping your opponent's shoulder and swinging them down. |
@@ -1113,8 +1109,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 | T4<br>**Kimedashi**<br>極め出し | Power + Spirit | Arm barring force out - immobilizing your opponent's arms and shoulders with your arms and forcing them out of the dohyo. |
 | Counter<br>Sequence | | **Tsuridashi** \> Tawara Kaiten \> **Katasukashi** \> Inashi \> **Hikiotoshi** \> Makikae \> **Kimedashi** \> Tsuppari \> **Tsuridashi** |
 
-
-| **Oshi** | **押し** |  |
+| **Oshi** | **押し** | Description |
 | --- | --- | --- |
 | O1<br>**Hatakikomi**<br>叩き込み | Spirit + Footwork | Slap down - Slapping down on your opponent's shoulder, back, or arm and forcing them to fall forwards to the clay. |  
 | O2<br>**Okuridashi**<br>送り出し | Spirit + Balance | Rear push out - to push your opponent out of the dohyo from behind. |  
@@ -1129,7 +1124,7 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 #### [Defenses](#defenses)
 
 
-| Defenses |  | Counters | Countered by |
+| Defenses | Stats | Counters | Countered by |
 | --- | --- | --- | --- |
 | D1 - **Inashi** - 往なし |
 | To sidestep or dodge your opponent's attack.<br>Transitions into Kakete or Yotsu stances.| Footwork + Power | Yorikiri, Kotenage,<br>Hikiotoshi, Oshidashi | Shitatenage, Kakenage,<br>Katasukashi, Tsukidashi. |

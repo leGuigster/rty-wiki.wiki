@@ -524,7 +524,7 @@ The basic roll for actions is equal to 5d(base die).
 Base die value increases after completing a certain number of basho, as follows:
 
 
-| Basho Completed | Base Die Value |  |
+| Basho Completed | Base Die Value |
 | :---: | :---: |
 | 0 | 20 |
 | 1 | 21 |

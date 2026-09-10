@@ -1077,30 +1077,23 @@ If one rikishi rolls 50 or more points higher than their opponent at the Tachiai
 #### [Kimarite](#kimarite)
 
 
-| **Yotsu** 四つ |  |
-| --- | --- |
-| Y1 | **Yorikiri** | ???? | Power + Balance |  |
-| Frontal force out - maintaining a grip on your opponent's mawashi, forcing them backwards out of the ring. |  |
-| Y2 | **Uwatehineri** | ???? | Power + Technique |  |
-| Overarm twist - to grab the belt of your opponent with an outside grip and twist them down to the side of the grabbing hand. |  |
-| Y3 | **Uwatenage** | ???? | Power + Spirit |  |
-| Overarm throw - extending your arm over your opponent's arm to grab their mawashi and throwing them to the ground while turning sideways. |  |
-| Y4 | **Shitatenage** | ???? | Balance + Footwork |  |
-| Underarm throw - extending your arm under your opponent's arm to grab their mawashi and turning sideways, pulling down and throwing them to the ground. |  |
-| Counter Sequence | **Yorikiri** \> Tsuppari \> **Uwatehineri** \> Hanmi \> **Uwatenage** \> Tawara Kaiten \> **Shitatenage** \> Inashi \> **Yorikiri** |
+| **Yotsu** ?? | | | 
+| --- | ---  | --- |
+| Y1<BR>**Yorikiri**<BR>寄り切り  | Power + Balance |  Frontal force out - maintaining a grip on your opponent's mawashi, forcing them backwards out of the ring. |  
+| Y2<BR>**Uwatehineri**<BR>上手捻り | Power + Technique | Overarm twist - to grab the belt of your opponent with an outside grip and twist them down to the side of the grabbing hand. |  
+| Y3<BR>**Uwatenage**<BR>上手投げ | Power + Spirit | Overarm throw - extending your arm over your opponent's arm to grab their mawashi and throwing them to the ground while turning sideways. |  
+| Y4<BR>**Shitatenage**<BR>下手投げ | Balance + Footwork | Underarm throw - extending your arm under your opponent's arm to grab their mawashi and turning sideways, pulling down and throwing them to the ground. |  
+| Counter Sequence | | **Yorikiri** \> Tsuppari \> **Uwatehineri** \> Hanmi \> **Uwatenage** \> Tawara Kaiten \> **Shitatenage** \> Inashi \> **Yorikiri** |
 
 
-| **Nagete** ??? |  |
-| --- | --- |
-| N1 | **Kakenage** | ???? | Balance + Spirit |  |
-| Inner thigh throw - to hook your leg inside your opponent's leg and lift it to execute a throw. |  |
-| N2 | **Kotenage** | ???? | Balance + Power |  |
-| Armlock throw - wrapping your arm around your opponent's extended arm, then throwing them to the ground without touching their mawashi. |  |
-| N3 | **Sukuinage** | ???? | Balance + Footwork |  |
-| Beltless arm throw - extending your arm under your opponent's armpit and across their back while turning sideways, forcing them forward and throwing them to the ground without touching the mawashi. |  |
-| N4 | **Kubinage** | ??? | Spirit + Technique |  |
-| Headlock throw - wrapping your opponent's head (or neck) in your arms and throwing them down. |  |
-| Counter Sequence | **Kakenage** \> Inashi \> **Kotenage** \> Makikae \> **Sukuinage** \> Tsuppari \> **Kubinage** \> Hanmi \> **Kakenage** |
+
+| Nagete |  投げ手 |  |
+| --- | --- | --- |
+|  N1<br>**Kakenage**<br> 掛け投げ | Balance + Spirit | Inner thigh throw - to hook your leg inside your opponent's leg and lift it to execute a throw. |
+|  N2<br> **Kotenage**<br>小手投げ  | Balance + Power | Armlock throw - wrapping your arm around your opponent's extended arm, then throwing them to the ground without touching their mawashi. |
+|  N3 <br>**Sukuinage**<br>掬い投げ  | Balance + Footwork | Beltless arm throw - extending your arm under your opponent's armpit and across their back while turning sideways, forcing them forward and throwing them to the ground without touching the mawashi. |
+|  N4<br> **Kubinage**<br>首投げ  | Spirit + Technique | Headlock throw - wrapping your opponent's head (or neck) in your arms and throwing them down. |
+| Counter Sequence |  | **Kakenage** > Inashi > **Kotenage** > Makikae > **Sukuinage** > Tsuppari > **Kubinage** > Hanmi > **Kakenage** |
 
 
 | **Kakete** ??? |  |

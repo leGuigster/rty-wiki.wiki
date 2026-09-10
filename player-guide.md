@@ -1235,7 +1235,7 @@ If the defender rolls 50 or more points higher than their opponent, this Critica
 ### [Monoii](#monoii)
 
 
-???
+物言い
 
 If the attacker rolls equal to or within 2 points higher than the defender, a Monoii occurs.
 

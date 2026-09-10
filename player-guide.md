@@ -751,7 +751,7 @@ As of 7/25/22, the guidelines are as follows:
 #### [Kyujo](#kyujo)
 
 
-??
+休場
 
 **Pre-Basho**
 
@@ -792,7 +792,7 @@ If Kyujo is not declared Mid-Basho (6 matches missed in a row = Auto-Kyujo), the
 #### [Kosho](#kosho)
 
 
-??
+公傷
 
 Kosho does not count toward the number of completed basho for determining **[\#Base Die](#base-die)** value.
 
@@ -813,7 +813,7 @@ If declared **Mid-Basho**, the Rikishi
 #### [Banzukegai](#banzukegai)
 
 
-??? (literally, "outside of the Banzuke")
+番付外 (literally, "outside of the Banzuke")
 
 Kyujo \#1
 
@@ -834,7 +834,7 @@ Consecutive Kyujo \#3
 ### [Kensho & Mochikyukin](#kensho--mochikyukin)
 
 
-**Kensho (Kenshokin) ???** is currency readily available to a Rikishi.
+**Kensho (Kenshokin) 懸賞金 ** is currency readily available to a Rikishi.
 
 Kensho is acquired
 
@@ -856,7 +856,7 @@ Kensho may be used
 
 * for various functions in certain **[\#Jungyo](#jungyo)**
 
-**Mochikyukin ????** is currency that is saved for use once a Rikishi declares **[\#Intai](#intai)**
+**Mochikyukin 持ち給金** is currency that is saved for use once a Rikishi declares **[\#Intai](#intai)**
 
 * Mochikyukin is acquired after every Basho
 
@@ -934,7 +934,7 @@ Rikishi are no longer required to **[Intai](#intai)** immediately after completi
 #### [Intai](#intai)
 
 
-There are various circumstances under which a Rikishi may declare Intai ??, retirement.
+There are various circumstances under which a Rikishi may declare Intai 引退, retirement.
 
 * A Rikishi may willingly declare Intai at any time, e.g. if their Player wishes to make a new Rikishi, needs to leave the game, etc.
 

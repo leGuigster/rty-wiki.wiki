@@ -338,9 +338,8 @@ The Training Roll forumla is:
 
 X = Threshold value that must be rolled equal to or higher to be counted as a success, where each success gives 1 Training Point.
 
-| Training Roll Threshold |  |
-| :---: | :---: |
 | Basho Completed | Threshold Value (X) |  |
+| :---: | :---: |
 | 0-1 | 10 |
 | 2-3 | 11 |
 | 4-5 | 13 |
@@ -353,9 +352,10 @@ X = Threshold value that must be rolled equal to or higher to be counted as a su
 
 
 
-| Training Roll Bonuses (cumulative) |  |
-| :---: | --- |
+Training Roll Bonuses (cumulative)
+
 | Bonus |Condition |
+| :---: | --- |
 | +0 | None (default value) |
 | +1 | Juryo / Makushita / Sandanme Yusho |
 | | Makuuchi Jun Yusho |
@@ -366,9 +366,8 @@ X = Threshold value that must be rolled equal to or higher to be counted as a su
 Certain Perks may affect the Training Roll formula
 
 
-| Training Roll Perks |  |
-| :---: | --- |
 | Perk Code |Description |Requirement to purchase |  |
+| :---: | --- |
 | T1a | -1 t on each training roll | Sekiwake x2 |
 | T1b | -1 t bonus when earning a prize | Komusubi x2 |
 | T1c | -1 t on KK, +1t on 7-8, +2 t on 6-9 or worse | Maegashira x5 |
@@ -525,9 +524,8 @@ The basic roll for actions is equal to 5d(base die).
 Base die value increases after completing a certain number of basho, as follows:
 
 
-| Base Die Value |  |
-| :---: | :---: |
 | Basho Completed | Base Die Value |  |
+| :---: | :---: |
 | 0 | 20 |
 | 1 | 21 |
 | 3 | 22 |
@@ -551,10 +549,8 @@ Accumulating 15 **[\#Base Fatigue](#base-fatigue)** will drop Base Die Value by 
 
 A Rikishi with a high Base Die who drops to lower divisions may have their Base Die temporarily capped as follows:
 
-
-| Base Die Division Caps |  |
-| --- | :---: |
 | Division | Base Die Cap |  |
+| :---: | :---: |
 | Makuuchi | None |
 | Juryo | b24 |
 | Makushita | b22 |
@@ -688,9 +684,8 @@ After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 As of 3/25/23, Base Injury Threshold is determined by rank
 
 
-| Base Injury Threshold |  |
+| Rank | Base Injury<br>Threshold |  |
 | :---: | :---: |
-| Rank | Injury Threshold |  |
 | Juryo / Makushita / Sandanme | 99 |
 | Makuuchi | 96 |
 | Sanyaku | 94 |

@@ -366,7 +366,7 @@ Training Roll Bonuses (cumulative)
 Certain Perks may affect the Training Roll formula
 
 
-| Perk Code |Description |Requirement to purchase | 
+| Perk Code | Description |Requirement to purchase | 
 | :---: | --- |
 | T1a | -1 t on each training roll | Sekiwake x2 |
 | T1b | -1 t bonus when earning a prize | Komusubi x2 |

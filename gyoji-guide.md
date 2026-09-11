@@ -259,7 +259,7 @@ New Rikishi?
 
 Perks?
 
-* check against <https://github.com/leGuigster/rty-wiki/wiki/gyoji-guide/_edit#perks>
+* check against <https://github.com/leGuigster/rty-wiki/wiki/gyoji-guide/#perks>
 
 
 | Training Roll Perks |  |

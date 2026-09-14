@@ -659,6 +659,8 @@ When rolling manually for Slohyo, the command **`!injure shikona fatigue=# injur
 
 Injuries are healed between basho following an automatic formula.
 
+Leftover injury points are carried over and are taken into account for the next basho recovery calculation.
+
 | | Injury recovery | Examples |
 | --- | --- | --- |
 | Basho 0-10 | 75% per stat rounded up | full heals up to 3. 4 would have 1 left over. |
@@ -666,12 +668,9 @@ Injuries are healed between basho following an automatic formula.
 | Basho 16-20 | 30% per stat rounded up | 3 injury = 1 recovery. 4 injury = 2 recovery |
 | Basho 21+ | 25% per stat rounded up | 4 injury = 1 recovery. 5 injury = 2 recovery |
 
+<!-- OLD INJURY RECOVERY SECTION
 
-
-_This Section is a work in progress to detail the process_
-
-
-<!--Basic formula is **2d50 t33 +1**
+Basic formula is **2d50 t33 +1**
 
 After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 
@@ -683,7 +682,10 @@ After each Basho, Recovery Rolls are made for Rikishi who have been injured.
 
 * Extra recovery points are not carried over.
 
-* Permanent Injuries cannot be recovered.-->
+* Permanent Injuries cannot be recovered.
+
+END OF OLD SECTIOM-->
+
 
 **NOTE:** Injuries are not automatically healed by the bot.
 They must be manually applied with the **`!register`** command either by the player during Degeiko or by a Gyoji when readying for the next Basho.

@@ -46,7 +46,7 @@
 
 * **[Oyakata Bonus](Guide-Main#oyakata-bonus)**?
 
-  * Makuuchi = +8 Focus Points
+  * Makuuchi = +8 Focus Points (or +10 for Yokozuna/Ozeki if no F2D perk)
 
   * Juryo = +2 Momentum (stacks with other Momentum)
 

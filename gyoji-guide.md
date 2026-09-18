@@ -4,19 +4,19 @@
 
 * Did Rikishi win **[\#Special Prizes](Guide-Main#special-prizes)** last Basho?
 
-  * 1 Special Prize = +1 Training Point
-
-  * 2 Special Prizes = above + 1 Recovery Die (if not already owned)
-
-  * 3 Special Prizes = above + 10 Focus Points
+| Number of special prizes | Reward |
+| :---: | --- |
+| 1 Special Prize | +1 Training Point |
+| 2 Special Prizes | above + 1 Recovery Die (if not already owned) |
+| 3 Special Prizes | above + 10 Focus Points |
 
 * Yusho or Jun Yusho?
 
-  * Makuuchi Yusho = +2 Training Points (stacks with other bonuses)
-
-  * Makuuchi Jun Yusho = +1 Training Point (stacks with other bonuses)
-
-  * Juryo/Makushita Yusho = +1 Training Point (stacks with other bonuses)
+|  | Reward |
+| - | - |
+| Makuuchi Yusho | +2 Training Points (stacks with other bonuses) |
+| Makuuchi Jun Yusho | +1 Training Point (stacks with other bonuses) |
+| Juryo/Makushita Yusho | +1 Training Point (stacks with other bonuses) |
 
 * Check **[\#Base Die](Guide-Main#base-die)**
 
@@ -42,7 +42,7 @@
 
 * **[\#Stat Line legal](Guide-Main#stat-line-legality)**, even with injuries?
 
-* Check Heya Bonus
+* Check Heya Bonus (applied automatically)
 
 * **[Oyakata Bonus](Guide-Main#oyakata-bonus)**?
 
@@ -56,14 +56,11 @@
 
 * TP Threshold?
 
-
-
 | Total TP Spent | Cost to Raise Attribute |
 | :---: | :---: |
 | 0-12 | 1 |
 | 13-36 | 2 |
 | 37+ | 3 |
-
 
 
 The columns **MUST** be split between each threshold for the sheet to calculate correctly!
@@ -77,19 +74,16 @@ The columns **MUST** be split between each threshold for the sheet to calculate 
 
 **Codes**
 
-* **Y1-Y4, N1-N4, K1-K4, T1-T4, O1-O4** = Kimarite Codes
+| Code | Description |
+| :-: | - |
+| **Y1-Y4, N1-N4, K1-K4, <br>T1-T4, O1-O4** | Kimarite Codes |
+| **\[kimariteCode\]x** | Win by Spec variant (roll of 90+), e.g. K1a |
+| **CRIT** | Win by Crit Tachiai |
+| **R** | Win by Reversal / _gyoji gunbai sashichigae_ |
+| **F** | Fusen win/Fusensho |
+| **L** | Loss by kimarite or Fusen loss/Fusenpai |
 
-* **\[kimariteCode\]x** = win by Spec variant, e.g. K1a
 
-* **CRIT** = win by Crit Tachiai
-
-* **R** = win by Reversal / gyoji gunbai sashichigae
-
-* **F** = Fusen win/Fusensho
-
-* **L** = Loss by kimarite or Fusen loss/Fusenpai
-
-------------------------------------------------------------------------
 
 ## [\#Base Die Drop](#base-die-drop)
 
@@ -105,7 +99,7 @@ The columns **MUST** be split between each threshold for the sheet to calculate 
 
 ## [Slohyo](#slohyo)
 
-* Check version of Gyoji Tool in *\#gyoji-quick-links*
+* Check version of Gyoji Tool in [*\#gyoji-quick-links*](https://discord.com/channels/600253054314348582/635745455183233035/1539634748186435604)
 
 * Are the Slohyo responses valid? Tachiai links properly into chosen Kimarite?
 
@@ -119,6 +113,8 @@ Run Slohyo
 * Matta? (difference of 0-2)
 
 * CRIT Tachiai? (difference of 50+)
+
+* Critical defense? (difference of 50+)
 
 Past Round 2?
 
@@ -152,30 +148,27 @@ End Slohyo
 
 # Post Basho
 
-## Prizes and Yusho
+## Prizes and Yusho codes
 
 
 **Yusho**
 
-* **Y** = Makuuchi Yusho
-
-* **JY** = Makuuchi Jun Yusho
-
-* **JC** = Juryo Yusho
-
-* **MsC** = Makushita Yusho
-
-* **SdC** = Sandanme Yusho
+| Code | Description |
+| :-: | - |
+| **Y** | Makuuchi Yusho |
+| **JY** | Makuuchi Jun Yusho |
+| **JC** | Juryo Yusho |
+| **MsC** | Makushita Yusho |
+| **SdC** | Sandanme Yusho |
 
 **Prizes**
 
-* **O** = Outstanding Performance / Shukunsho
-
-* **F** = Fighting Spirit / Kantosho
-
-* **T** = Technique / Ginosho
-
-* **Shimpan's Recognition** does not have a code and must be added to Focus Points manually.
+| Code | Description |
+| :-: | - |
+| **O** | Outstanding Performance / Shukunsho |
+| **F** | Fighting Spirit / Kantosho |
+| **T** | Technique / Ginosho |
+| | **Shimpan's Recognition** does not have a code and must be added to Focus Points manually. |
 
 ## Kensho
 
@@ -197,9 +190,8 @@ End Slohyo
 
 X = training roll threshold based on \# of basho completed (for more details, see: **[Guide:Main#Training Rolls](Guide-Main#training-rolls)**)
 
-| Training Roll Threshold |  |
-| --- | --- |
-| Basho Completed | Threshold Value (X) |  |
+| Basho Completed | Threshold Value (X) |
+| :---: | :---: |
 | 0-1 | 10 |
 | 2-3 | 11 |
 | 4-5 | 13 |
@@ -210,18 +202,17 @@ X = training roll threshold based on \# of basho completed (for more details, se
 | 17-19 | 30 |
 | 20+ | 36 |
 
+Training Roll Bonuses (cumulative) 
 
-
-| Training Roll Bonuses (cumulative) |  |
-| --- | --- |
 | Bonus | Condition |
+| :---: | --- |
 | +0 | None (default value) |
 | +1 | Juryo / Makushita / Sandanme Yusho |
 | | Makuuchi Jun Yusho |
 | | Makuuchi Special Prize |
 | +2 | Makuuchi Yusho |
-### Mid's middling flowchart
 
+### Mid's middling flowchart
 
 Kosho?
 
@@ -261,22 +252,24 @@ Perks?
 
 * check against <https://github.com/leGuigster/rty-wiki/wiki/gyoji-guide/#perks>
 
+Training Roll Perks
 
-| Training Roll Perks |  |
-| --- | --- |
-| Perk Code |Description |Requirement to purchase |  |
-| T1a | -1 t on each training roll | Sekiwake x2 |
-| T1b | -1 t bonus when earning a prize | Komusubi x2 |
-| T1c | -1 t on KK, +1t on 7-8, +2 t on 6-9 or worse | Maegashira x5 |
-| T2a | add +ir3 to training rolls | Ozeki |
-| T2b | add +r3 (not +ir3) to training rolls | Komusubi x5 |
-| T2c | 2 TP floor until you reach b25 | Maegashira x5 |
-| T2d | 3 TP protection extends until you reach b22 | Juryo x3 |
+| Perk Code | Description | 
+| :---: | --- | 
+| T1a | -1 t on each training roll | 
+| T1b | -1 t bonus when earning a prize | 
+| T1c | -1 t on KK, +1t on 7-8, +2 t on 6-9 or worse | 
+| T2a | add +ir3 to training rolls | 
+| T2b | add +r3 (not +ir3) to training rolls |
+| T2c | 2 TP floor until you reach b25 | 
+| T2d | 3 TP protection extends until you reach b22 | 
 
 
 everyone else
 
 * **4d40 t(X) + 3**
+
+<!-- **Recovery rolls are not used anymore, this section is obsolete**
 
 ## [Recovery Rolls](#recovery-rolls)
 
@@ -305,7 +298,8 @@ Base Die?
 
 * after the first drop, every 10 unique injuries = lose 4 basho worth of progress on base die
 
-------------------------------------------------------------------------
+-->
+
 
 # [Perks](#perks)
 

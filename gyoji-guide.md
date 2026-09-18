@@ -353,3 +353,34 @@ Only one variant of a perk (ending with a letter, e.g. S1 _A_, S1 _B_ etc..) can
 | Makushita Tsukidashi | M2 | 15000 | Full stats can be applied in first basho<br>To be bought with S1C or S1D |
 |  |  |  |  |
 | Kabu | K1 | 42000 | A retired Player can begin their own heya |
+
+<!-- 
+
+THIS SECTION IS A WORK IN PROGRESS - not published yet
+
+# Manual bout
+
+Manual bout
+
+If the bot crashes during a bout and the original bout cannot be replicated (e.g. at tachiai or round 1), ask a gyoji to run the bout manually.
+If you're not sure about how manual bouts are run, it's OK to wait and run it later.
+
+It is strongly encouraged to use the slohyo tool to get the right stats for rolls.
+
+Always double check the stats between the gyoji tool / master sheet and the bot before rolling any move
+
+commands are:
+
+Tachiai: !gyoji @discodname1 @discodname2  Tachiai
+
+Rounds: !gyoji @attacker @defender [stance]
+
+
+If using the gyoji tool:
+Enter the opponents
+Verify stats against bot
+Use the manual bout command (cell M8) for tachiai
+Update round number and attacker rikishi
+Ask the tachiai winner for a stance
+
+-->

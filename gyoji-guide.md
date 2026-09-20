@@ -307,7 +307,9 @@ A Prestiged Rikishi has six available slots with which to purchase Perks.
 
 Only one variant of a perk (ending with a letter, e.g. S1 _A_, S1 _B_ etc..) can be bought.
 
-**_Note_**: Perk codes have to be all caps when using the command `!perks shikona [perk code(s)]`
+**_Note_**: 
+- Perk codes have to be all caps when using the command `!perks shikona [perk code(s)]`
+- Perk codes have to be entered with the lower case variant in the master sheet (e.g. **F1a** instead of the all caps **F1A** in the bot)
 
 | Group | Code | Cost | Effect |
 | --- | --- | --- | --- |

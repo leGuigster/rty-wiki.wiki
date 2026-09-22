@@ -116,11 +116,10 @@ General guidelines, as of 8/18/23
 
   * All Shikona must be screened by the Gyoji before a new Rikishi can be registered / given the Amateur Rikishi role.
 
-  * If assistance is needed in choosing a Shikona, ask in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761). You can ping the @Translators role too.
+  * If assistance is needed in choosing a Shikona, ask in [*\#gyoji-hotline*](https://discord.com/channels/600253054314348582/600253771557109761). You can ping the `@Translators` role too.
+
 
 ##### [Shikona changes](#shikona-changes)
-
-
 
 Free Shikona changes are available
 
@@ -147,7 +146,7 @@ Rules for paid Shikona changes, as of 08/01/2023
 #### [Maezumo](#maezumo)
 
 
-All new Rikishi must spar the three Maezumo bots in any order:
+During the onboarding process with the assistance of a gyoji, all new rikishi must spar the three Maezumo bots in any order:
 
 * Maezuoshi
 
@@ -155,11 +154,11 @@ All new Rikishi must spar the three Maezumo bots in any order:
 
 * Maezukaze
 
-You are advised to ask a Gyoji for more help understanding the basic behaviours of the bots.
+A gyoji can help understand the basic behaviours of the bots. Those personalities can also be found in the [Matches versus bots](#matches-versus-bots) section.
 
-Afterwards, they will become an **Amateur Rikishi** and acquire their first Training Roll.
+After Maezumo is completed the new rikishi will get the **Amateur rikishi** status as well as their first **[\#Training Roll](#training-rolls)**.
 
-If all three bouts are won, that Rikishi will also gain the **Amateur Yokozuna** role.
+If all three bouts are won, that Rikishi will gain the **Amateur Yokozuna** role.
 
 ------------------------------------------------------------------------
 
@@ -187,6 +186,8 @@ The current heya list as of Hatsu 2024 is:
 * Nagisa
 
 * Umanoshima
+
+* Konomori
 
 Please refer to the *\#heya-recruitment-page* channel for more information about each Heya and to check their current recruitment status.
 
@@ -306,11 +307,11 @@ Training Rolls are done
 
   * The training roll may be modified according to the total number of bouts completed, at the gyoji's discretion.
 
-    * 12 or more bouts completed = full Training and Recovery Rolls and full Base Die progression
+    * 12 or more bouts completed = full Training Rolls and full Base Die progression
 
-    * 11 or fewer bouts completed = weakened Training and Recovery Rolls (no +1 modifier), full Base Die progression
+    * 11 or fewer bouts completed = weakened Training Rolls, full Base Die progression
 
-    * 8 or fewer bouts completed = no Training or Recovery Rolls, no Base Die progression
+    * 8 or fewer bouts completed = no Training Rolls, no Base Die progression
 
   * Rikishi who have completed 20+ Basho will receive 2 TP instead of a Training Roll (mostly to heal fatigue).
 
@@ -750,13 +751,13 @@ Two or more declared Kyujo in a row may affect a Rikishi's position on the Banzu
 
 If a rikishi is a no-show and does not fight any bouts during a block, their matches may be replaced with bot fights or rescheduled against other human players.
 
-The total amount of missed bouts received in a basho may affect Training and Recovery Rolls as described below. Fusen losses also count as missed bouts.
+The total amount of missed bouts received in a basho may affect Training Rolls as described below. Fusen losses also count as missed bouts.
 
-* 3-6 missed bouts may result in altered roll modifiers for Training and Recovery Rolls
+* 3-6 missed bouts may result in altered roll modifiers for Training Rolls
 
-* 7+ missed bouts means the Rikishi in question does not receive a post-basho Training Roll, Recovery Roll, or Base Die progression.
+* 7+ missed bouts means the Rikishi in question does not receive a post-basho Training Roll or Base Die progression.
 
-* Missing all bouts in a block will result in Auto-Kyujo for that Rikishi and they will not receive a post-basho Training Roll, Recovery Roll, or Base Die progression. Their opponents will have their matches rescheduled against bots.
+* Missing all bouts in a block will result in Auto-Kyujo for that Rikishi and they will not receive a post-basho Training Roll or Base Die progression. Their opponents will have their matches rescheduled against bots.
 
 As of 7/25/22, the guidelines are as follows:
 
@@ -772,13 +773,13 @@ If Kyujo is declared Pre-Basho, the Rikishi
 
 * will experience Banzuke movement close to HALF of that of a 0-0-15 score
 
-* does not receive post-Basho Training or Recovery rolls
+* does not receive post-Basho Training rolls
 
 If Kyujo is not declared before a Basho (Auto-Kyujo), the Rikishi
 
 * will experience Banzuke movement close to that of a 0-0-15 score
 
-* does not receive post-Basho Training or Recovery rolls
+* does not receive post-Basho Training rolls
 
 **Mid-Basho**
 
@@ -787,7 +788,7 @@ If Kyujo is declared Mid-Basho, the Rikishi
 
 * does not earn any Mochikyukin for that Basho
 
-* receives modified post-Basho Training/Recovery rolls based on days participated and at the Gyoji's discretion
+* receives modified post-Basho Training rolls based on days participated and at the Gyoji's discretion
 
 * is subject to Banzuke movement based on their final score
 
@@ -797,7 +798,7 @@ If Kyujo is not declared Mid-Basho (6 matches missed in a row = Auto-Kyujo), the
 
 * does not earn any Mochikyukin for that Basho
 
-* does not receive training or recovery rolls
+* does not receive training rolls
 
 * is subject to Banzuke movement based on their final score
 
@@ -812,13 +813,13 @@ If declared **Pre-Basho**, the Rikishi
 
 * will experience minimal Banzuke movement, at the Banzuke Team's discretion
 
-* does not receive post-Basho Training or Recovery rolls
+* does not receive post-Basho Training rolls
 
 If declared **Mid-Basho**, the Rikishi
 
 * does not earn any mochikyukin for that Basho
 
-* receives modified post-Basho Training/Recovery rolls based on days participated and at the Gyoji's discretion
+* receives modified post-Basho Training rolls based on days participated and at the Gyoji's discretion
 
 * will experience Banzuke movement according to their score at the time Kosho is declared
 
@@ -933,7 +934,7 @@ Rikishi are no longer required to **[Intai](#intai)** immediately after completi
 
 * No **[\#Training Rolls](#training-rolls)** for the Rikishi. A flat 2 Training Points is received for completing Degeiko.
 
-* **[\#Recovery Rolls](#injury-recovery)** are still received after each Basho.
+* **[\#Injury Recovery](#injury-recovery)** are still received after each Basho.
 
 * **[\#Kensho & Mochikyukin](#kensho--mochikyukin)** are no longer acquired after each Basho.
 
@@ -1490,13 +1491,13 @@ Fusen losses are given in the following situations:
 
 * Focus and Fatigue Dice are still spent, and Injury Rolls are still applied for both rikishi
 
-The total amount of missed bouts received in a basho may affect Training and Recovery Rolls as described below. Fusen losses also count as missed bouts.
+The total amount of missed bouts received in a basho may affect Training Rolls as described below. Fusen losses also count as missed bouts.
 
-* 3-6 missed bouts may result in altered roll modifiers for Training and Recovery Rolls
+* 3-6 missed bouts may result in altered roll modifiers for Training
 
-* 7+ missed bouts means the Rikishi in question does not receive a post-basho Training Roll, Recovery Roll, or Base Die progression.
+* 7+ missed bouts means the Rikishi in question does not receive a post-basho Training Roll or Base Die progression.
 
-* Missing all bouts in a block will result in Auto-Kyujo for that Rikishi and they will not receive a post-basho Training Roll, Recovery Roll, or Base Die progression. Their opponents will have their matches rescheduled against bots.
+* Missing all bouts in a block will result in Auto-Kyujo for that Rikishi and they will not receive a post-basho Training Roll or Base Die progression. Their opponents will have their matches rescheduled against bots.
 
 ------------------------------------------------------------------------
 

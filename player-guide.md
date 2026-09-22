@@ -479,7 +479,7 @@ As of Hatsu 2024:
 
 * Oyakata are no longer limited to giving one bonus per division.
 
-* The Juryo Momentum Bonus now stacks with other **[Momentum Bonuses](#momentum-bonus)** earned by that Rikishi.
+* The Juryo Momentum Bonus now stacks with other **[\#Momentum](#momentum)** bonuses earned by that Rikishi.
 
 * A Rikishi may not receive an Oyakata Bonus for two basho in a row.
 

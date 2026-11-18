@@ -261,8 +261,8 @@ Training Roll Perks
 | T1c | -1 t on KK, +1t on 7-8, +2 t on 6-9 or worse | 
 | T2a | add +ir3 to training rolls | 
 | T2b | add +r3 (not +ir3) to training rolls |
-| T2c | 2 TP floor until you reach b25 | 
-| T2d | 3 TP protection extends until you reach b22 | 
+| T2c | 4 TP floor until you reach b25 | 
+| T2d | 5 TP protection extends until you reach b22 | 
 
 
 everyone else

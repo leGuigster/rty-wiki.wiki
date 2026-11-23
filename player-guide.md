@@ -648,7 +648,7 @@ When rolling manually for Slohyo, the command **`!injure shikona fatigue=# injur
 
 * Each unique Temporary Injury adds +1 Base Fatigue.
 
-* If a stat were to go below 2: the stat stays at 2, the difference is added to Base Fatigue.
+* If a stat were to go below 2: the stat stays at 2, the difference is added to Base Fatigue (except in Makushita or Sandanme).
 
 * Every 5 Temporary Injuries sustained to a single Attribute will result in an additional Permanent Injury, reducing that stat by 1.
 
